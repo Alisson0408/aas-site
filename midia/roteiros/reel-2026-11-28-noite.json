@@ -1,0 +1,13 @@
+{"trilha": 0,
+ "capa_dur": 0.5,
+ "capa": {"eyebrow":"PROJETOS EM DESTAQUE","linhas":["Seu site não é","um modelo pronto."],"ouro":[1],"selo":"CADA NICHO, UM SITE","size":100},
+ "cenas": [
+ {"t":"texto","eyebrow":"VOCÊ JÁ REPAROU?","linhas":["Mesmo layout.","Outra cor.","Mais uma marca igual."],"ouro":[2],"dur":2.4,"size":92},
+ {"t":"versus","eyebrow":"QUAL COMBINA COM A SUA MARCA?","lados":[
+   {"rotulo":"Modelo pronto","pre":"resultado","grande":"Igual","itens":["Layout de todo mundo","Texto genérico","Você se adapta a ele"],"destaque":false},
+   {"rotulo":"Site AAS","pre":"resultado","grande":"Seu","itens":["Pensado para o nicho","Sua história e fotos","Ele se adapta a você"],"destaque":true}],
+  "rodape":"Descoberta antes de criar.","dur":5.2},
+ {"t":"portfolio","eyebrow":"UM NICHO, UM SITE","projetos":["adao-rosa-monteiro","christian-gois","brasa-burger"],"por":1.2},
+ {"t":"numero","eyebrow":"ANTES DA ENTREGA","grande":"4 rodadas","linhas":["de ajustes até ficar","com a cara da sua marca."],"dur":2.6},
+ {"t":"cta","linhas":["Veja mais projetos","no link da bio."],"ouro":[1],"botao":"VEJA O PORTFÓLIO","rodape":"Link na bio  ·  WhatsApp (19) 98952-2187","dur":3.2}
+]}
