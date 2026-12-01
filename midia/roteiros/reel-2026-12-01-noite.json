@@ -1,0 +1,13 @@
+{"trilha": 1,
+ "capa_dur": 0.5,
+ "capa": {"eyebrow":"PREÇO TRANSPARENTE","linhas":["Quanto custa","um site?","Aqui não é segredo."],"ouro":[2],"selo":"PREÇO NA TELA","size":96},
+ "cenas": [
+ {"t":"texto","eyebrow":"JÁ ACONTECEU COM VOCÊ?","linhas":["Pediu o preço.","Ouviu “depende”.","E ficou sem resposta."],"ouro":[2],"dur":2.4,"size":92},
+ {"t":"versus","eyebrow":"O PREÇO NA MESA","lados":[
+   {"rotulo":"Página de vendas","pre":"a partir de","grande":"R$ 600","itens":["Uma página","Uma oferta","Foco em vender"],"destaque":false},
+   {"rotulo":"Site institucional","pre":"a partir de","grande":"R$ 700","itens":["Várias seções","Sua marca completa","Serviços e contato"],"destaque":true}],
+  "rodape":"Domínio e hospedagem inclusos.","dur":5.4},
+ {"t":"lista","eyebrow":"JÁ VEM NO PREÇO","itens":["Domínio e hospedagem","Entrega em 7 dias","4 rodadas de ajustes","Garantia de 90 dias"],"dur":3.6},
+ {"t":"numero","eyebrow":"COMO PAGAR","grande":"Pix","linhas":["ou cartão de crédito","pela Kiwify."],"dur":2.4},
+ {"t":"cta","linhas":["Peça seu orçamento","no link da bio."],"ouro":[1],"botao":"PEÇA SEU ORÇAMENTO","rodape":"Link na bio  ·  WhatsApp (19) 98952-2187","dur":3.2}
+]}
