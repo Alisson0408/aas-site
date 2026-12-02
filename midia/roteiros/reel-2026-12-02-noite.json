@@ -1,0 +1,94 @@
+{
+ "trilha": 0,
+ "capa_dur": 0.5,
+ "capa": {
+  "eyebrow": "RESTAURANTES · DOCERIAS · DELIVERY",
+  "linhas": [
+   "Encomenda",
+   "de Natal não cabe",
+   "no direct."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "VÍDEO DE 18s",
+  "size": 96
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "DEZEMBRO NA SUA COZINHA",
+   "linhas": [
+    "Cardápio em prints.",
+    "Preço por áudio.",
+    "Pedido perdido no chat."
+   ],
+   "ouro": [
+    2
+   ],
+   "dur": 2.7,
+   "size": 84
+  },
+  {
+   "t": "versus",
+   "eyebrow": "ONDE O CLIENTE DECIDE?",
+   "lados": [
+    {
+     "rotulo": "Só no direct",
+     "pre": "o cliente",
+     "grande": "Espera",
+     "itens": [
+      "Pergunta o preço",
+      "Aguarda resposta"
+     ],
+     "destaque": false
+    },
+    {
+     "rotulo": "Com site",
+     "pre": "o cliente",
+     "grande": "Escolhe",
+     "itens": [
+      "Cardápio sempre aberto",
+      "Chama já decidido"
+     ],
+     "destaque": true
+    }
+   ],
+   "rodape": "Cardápio, fotos e preços em um link só.",
+   "dur": 5.4
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "PROJETOS EM DESTAQUE · GASTRONOMIA",
+   "projetos": [
+    "mesa-rosa",
+    "brasa-burger"
+   ],
+   "por": 1.5
+  },
+  {
+   "t": "numero",
+   "eyebrow": "PRAZO DE ENTREGA DA AAS",
+   "grande": "7 dias",
+   "linhas": [
+    "Domínio e hospedagem inclusos.",
+    "Começou nesta semana?",
+    "No ar antes do Natal."
+   ],
+   "dur": 3.0
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Peça seu orçamento",
+    "no link da bio."
+   ],
+   "ouro": [
+    1
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187",
+   "dur": 3.2
+  }
+ ]
+}
