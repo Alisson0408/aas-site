@@ -1,0 +1,13 @@
+{"trilha": 2,
+ "capa_dur": 0.5,
+ "capa": {"eyebrow":"MITO: SITE DEMORA MESES","linhas":["Site não é","meta para","janeiro."],"ouro":[2],"selo":"VÍDEO DE 18s","size":104},
+ "cenas": [
+ {"t":"texto","eyebrow":"TODO FIM DE ANO É IGUAL","linhas":["“Ano que vem","eu faço meu site.”","E janeiro vira março."],"ouro":[2],"dur":2.5,"size":92},
+ {"t":"versus","eyebrow":"QUANTO TEMPO LEVA?","lados":[
+   {"rotulo":"O que você imagina","pre":"um site leva","grande":"Meses","itens":["Prazo que escapa","Projeto parado"],"destaque":false},
+   {"rotulo":"Na AAS","pre":"entrega em","grande":"7 dias","itens":["Domínio e hospedagem","4 rodadas de ajustes"],"destaque":true}],
+  "rodape":"Começou hoje? No ar ainda em dezembro.","dur":5.4},
+ {"t":"passos","eyebrow":"OS 7 DIAS, EM 4 ETAPAS","itens":[["Descoberta","sua marca e seu objetivo"],["Criação","o site com a sua cara"],["Refinamento","seus ajustes, até 4 rodadas"],["Publicação","no ar, com domínio próprio"]],"dur":4.6},
+ {"t":"texto","eyebrow":"A META DE VERDADE","linhas":["Comece janeiro","com o site","já no ar."],"ouro":[2],"dur":2.2,"size":104},
+ {"t":"cta","linhas":["Peça seu orçamento","no link da bio."],"ouro":[1],"botao":"PEÇA SEU ORÇAMENTO","rodape":"Link na bio  ·  WhatsApp (19) 98952-2187","dur":3.2}
+]}
