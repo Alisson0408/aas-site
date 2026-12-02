@@ -451,5 +451,16 @@
   "gancho": "Quanto custa um site? Aqui não é segredo.",
   "link": "https://www.instagram.com/reel/DgbB6PNRMI_/",
   "aprendizado": "Métricas antes de criar: não foi possível consultar os insights hoje — a conta do vidIQ está sem créditos (a análise de posts custa 5 créditos; publicar é gratuito). Decisão tomada com base no histórico: padrão que mais reteve segue 'gancho afirmativo + capa_dur 0,5 + 16–18 s + uma decisão visual (versus)' — 'Começar pequeno não é começar mal' 73,1%, 'Seu WhatsApp não é vitrine' 64,9%. Nada publicado pela AAS em 29/11, 30/11 nem na manhã de hoje (sem carrossel hoje). Pilar 'preço transparente' fora dos últimos 10 posts (o mito 'site é caro' de 25/11 escondia o preço até o fim; hoje o preço aparece cedo). Melhorias concretas sobre o anterior: capa que une pergunta + afirmação ('Quanto custa um site? / Aqui não é segredo.'); 1ª cena com dor real de quem pede orçamento ('Pediu o preço. Ouviu “depende”. E ficou sem resposta.'); versus com os DOIS preços reais (R$ 600 x R$ 700) já aos ~3 s, em vez de comparação abstrata; cena nova de forma de pagamento (Pix/cartão pela Kiwify), objeção 'como pago' ainda não usada em Reel; legenda com pergunta de escolha (página ou site completo). Trilha 1, 17,5 s. Correções na revisão: 'Pix ou cartão' estourava a largura no cartão grande (passou a 'Pix' + linha menor) e a capa quebrava 'um / site?' (reorganizada em 3 linhas). Testar no próximo: se o preço revelado cedo reter mais que o preço escondido (25/11, 9,6%), manter preço nos primeiros 3 s em posts de oferta; recarregar créditos do vidIQ para voltar a medir."
+ },
+ {
+  "data": "2026-12-02",
+  "formato": "reel",
+  "turno": "manhã",
+  "pilar": "Mitos: 'site demora meses' + Método AAS em 4 etapas — ângulo novo de dezembro: a meta 'ano que vem eu faço meu site' adiada para janeiro",
+  "gancho": "Site não é meta para janeiro.",
+  "link": "https://www.instagram.com/reel/DgcUHCjuVfi/",
+  "media_id": "18080445236589282",
+  "arquivo": "midia/reel-2026-12-02-manha.mp4",
+  "aprendizado": "Métricas antes de criar: insights indisponíveis de novo — vidIQ com 0 créditos (renova em 11/12); conexão do Instagram ativa e publicação gratuita funcionou. Decisão pelo histórico: repeti o padrão que mais reteve (gancho afirmativo 'X não é Y' + capa_dur 0,5 + 16–18 s + versus na 2ª cena). Pilar fora dos últimos 10 posts (mito 'demora meses' só tinha saído em carrossel, 19/11; método em Reel pela última vez em 20/11). Diferente do Reel da noite de ontem (preço). Melhorias concretas: gancho atrelado ao calendário real (dezembro, metas de ano novo) para quem começa o dia; 1ª cena com fala reconhecível do cliente entre aspas ('Ano que vem eu faço meu site.' / 'E janeiro vira março.'); versus de TEMPO (Meses x 7 dias) em vez de preço; cena passos mostrando as 4 etapas como prova do prazo; cena de virada positiva antes do CTA ('Comece janeiro com o site já no ar.'); legenda com pergunta sobre metas. Rodapé 'Começou hoje? No ar ainda em dezembro.' é só a conta dos 7 dias, sem escassez inventada. Trilha 2, 18,4 s. Testar no próximo: comparar versus de tempo x versus de preço quando houver créditos; em dezembro, repetir ganchos ligados ao fim de ano em outro pilar (ex.: garantia ou site x Instagram) se este reter acima de 60%."
  }
 ]
