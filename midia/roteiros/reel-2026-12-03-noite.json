@@ -1,0 +1,94 @@
+{
+ "trilha": 2,
+ "capa_dur": 0.5,
+ "capa": {
+  "eyebrow": "PARA PSICÓLOGOS E TERAPEUTAS",
+  "linhas": [
+   "Terapia",
+   "não começa",
+   "pelo direct."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "VÍDEO DE 18s",
+  "size": 100
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "PENSE NO SEU PACIENTE",
+   "linhas": [
+    "Ele quer ajuda.",
+    "Mas não quer",
+    "se expor."
+   ],
+   "ouro": [
+    2
+   ],
+   "sub": "Seguir, comentar, mandar direct... pesa.",
+   "dur": 2.8,
+   "size": 96
+  },
+  {
+   "t": "versus",
+   "eyebrow": "ANTES DA 1ª SESSÃO, ELE...",
+   "lados": [
+    {
+     "rotulo": "Só Instagram",
+     "pre": "o paciente",
+     "grande": "Hesita",
+     "itens": [
+      "Precisa seguir o perfil",
+      "Pergunta tudo no direct"
+     ],
+     "destaque": false
+    },
+    {
+     "rotulo": "Com site",
+     "pre": "o paciente",
+     "grande": "Agenda",
+     "itens": [
+      "Lê tudo com calma",
+      "Chama no WhatsApp"
+     ],
+     "destaque": true
+    }
+   ],
+   "rodape": "Discrição também é acolhimento.",
+   "dur": 5.0
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "PROJETOS EM DESTAQUE",
+   "projetos": [
+    "christian-gois",
+    "vanessa-oliveira"
+   ],
+   "por": 1.4
+  },
+  {
+   "t": "numero",
+   "eyebrow": "SITE INSTITUCIONAL A PARTIR DE",
+   "grande": "R$ 700",
+   "linhas": [
+    "No ar em 7 dias.",
+    "Com domínio e hospedagem."
+   ],
+   "dur": 3.0
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Peça seu orçamento",
+    "no link da bio."
+   ],
+   "ouro": [
+    1
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187",
+   "dur": 3.0
+  }
+ ]
+}
