@@ -1,0 +1,94 @@
+{
+ "trilha": 1,
+ "capa_dur": 0.5,
+ "capa": {
+  "eyebrow": "TESTE DE BOM DIA",
+  "linhas": [
+   "Seu negócio",
+   "não pode depender",
+   "de um app."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "VÍDEO DE 18s",
+  "size": 96
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "IMAGINE HOJE DE MANHÃ",
+   "linhas": [
+    "O Instagram",
+    "fora do ar.",
+    "O dia inteiro."
+   ],
+   "ouro": [
+    1
+   ],
+   "sub": "Onde o seu cliente te encontra?",
+   "dur": 2.6,
+   "size": 100
+  },
+  {
+   "t": "versus",
+   "eyebrow": "SE O APP CAIR, SUA MARCA...",
+   "lados": [
+    {
+     "rotulo": "Só Instagram",
+     "pre": "sua marca",
+     "grande": "Some",
+     "itens": [
+      "Perfil fora do ar",
+      "Cliente sem caminho"
+     ],
+     "destaque": false
+    },
+    {
+     "rotulo": "Com site",
+     "pre": "sua marca",
+     "grande": "Fica",
+     "itens": [
+      "Endereço com seu nome",
+      "WhatsApp a um toque"
+     ],
+     "destaque": true
+    }
+   ],
+   "rodape": "O app é emprestado. O site é seu.",
+   "dur": 5.0
+  },
+  {
+   "t": "lista",
+   "eyebrow": "O QUE É SÓ SEU NO SITE",
+   "itens": [
+    "Domínio com o seu nome",
+    "Hospedagem inclusa",
+    "No ar em 7 dias"
+   ],
+   "dur": 3.3
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "PROJETOS EM DESTAQUE",
+   "projetos": [
+    "christian-gois",
+    "adao-rosa-monteiro"
+   ],
+   "por": 1.4
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Peça seu orçamento",
+    "no link da bio."
+   ],
+   "ouro": [
+    1
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187",
+   "dur": 3.2
+  }
+ ]
+}
