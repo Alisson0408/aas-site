@@ -1,0 +1,137 @@
+{
+ "slides": [
+  {
+   "t": "texto",
+   "eyebrow": "CONFIANÇA · CONFIRA NO SEU SITE",
+   "linhas": [
+    "Ele entrou",
+    "no seu site.",
+    "E saiu sem chamar."
+   ],
+   "ouro": [
+    2
+   ],
+   "size": 108,
+   "sub": "4 detalhes que espantam cliente. Arraste."
+  },
+  {
+   "t": "versus",
+   "eyebrow": "DETALHE 1 DE 4 · ENDEREÇO",
+   "lados": [
+    {
+     "rotulo": "Espanta",
+     "grande": "Link",
+     "itens": [
+      "link genérico",
+      "difícil de lembrar"
+     ],
+     "destaque": false
+    },
+    {
+     "rotulo": "Confia",
+     "grande": ".com.br",
+     "itens": [
+      "seunome.com.br",
+      "fácil de indicar"
+     ],
+     "destaque": true
+    }
+   ],
+   "rodape": "Próximo: o contato.",
+   "size_itens": 36
+  },
+  {
+   "t": "versus",
+   "eyebrow": "DETALHE 2 DE 4 · CONTATO",
+   "lados": [
+    {
+     "rotulo": "Espanta",
+     "grande": "Some",
+     "itens": [
+      "contato escondido",
+      "só no rodapé"
+     ],
+     "destaque": false
+    },
+    {
+     "rotulo": "Confia",
+     "grande": "1 toque",
+     "itens": [
+      "WhatsApp visível",
+      "em toda tela"
+     ],
+     "destaque": true
+    }
+   ],
+   "rodape": "Próximo: a informação.",
+   "size_itens": 36
+  },
+  {
+   "t": "versus",
+   "eyebrow": "DETALHE 3 DE 4 · INFORMAÇÃO",
+   "lados": [
+    {
+     "rotulo": "Espanta",
+     "grande": "Dúvida",
+     "itens": [
+      "“chama no direct”",
+      "para tudo"
+     ],
+     "destaque": false
+    },
+    {
+     "rotulo": "Confia",
+     "grande": "Clareza",
+     "itens": [
+      "o que você faz",
+      "e como contratar"
+     ],
+     "destaque": true
+    }
+   ],
+   "rodape": "Próximo: a prova.",
+   "size_itens": 36
+  },
+  {
+   "t": "versus",
+   "eyebrow": "DETALHE 4 DE 4 · PROVA",
+   "lados": [
+    {
+     "rotulo": "Espanta",
+     "grande": "Vazio",
+     "itens": [
+      "só adjetivos",
+      "nenhum exemplo"
+     ],
+     "destaque": false
+    },
+    {
+     "rotulo": "Confia",
+     "grande": "Prova",
+     "itens": [
+      "trabalhos reais",
+      "fotos de verdade"
+     ],
+     "destaque": true
+    }
+   ],
+   "rodape": "Agora, um exemplo real.",
+   "size_itens": 36
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "OS 4 DETALHES NA PRÁTICA",
+   "projeto": "denise-resende",
+   "legenda": "Projeto em destaque criado pela AAS."
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Seu site pode",
+    "passar confiança."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "rodape": "Site a partir de R$ 700  ·  no ar em 7 dias"
+  }
+ ]
+}
