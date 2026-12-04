@@ -1,0 +1,93 @@
+{
+ "trilha": 1,
+ "capa_dur": 0.5,
+ "capa": {
+  "eyebrow": "PARA ARTISTAS E MÚSICOS",
+  "linhas": [
+   "Contratante",
+   "não rola o seu",
+   "feed inteiro."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "VÍDEO DE 18s",
+  "size": 100
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "PENSE NO CONTRATANTE",
+   "linhas": [
+    "Ele não tem tempo",
+    "para procurar",
+    "quem chamar."
+   ],
+   "ouro": [
+    2
+   ],
+   "sub": "Evento, casamento, bar, festa da empresa.",
+   "dur": 2.8,
+   "size": 92
+  },
+  {
+   "t": "versus",
+   "eyebrow": "PROCURANDO SEU SHOW, ELE...",
+   "lados": [
+    {
+     "rotulo": "Só Instagram",
+     "pre": "o contratante",
+     "grande": "Rola",
+     "itens": [
+      "Caça vídeo no feed",
+      "Pergunta tudo no direct"
+     ],
+     "destaque": false
+    },
+    {
+     "rotulo": "Com site",
+     "pre": "o contratante",
+     "grande": "Fecha",
+     "itens": [
+      "Vê vídeos e repertório",
+      "Chama no WhatsApp"
+     ],
+     "destaque": true
+    }
+   ],
+   "rodape": "Quem acha rápido, contrata rápido.",
+   "dur": 5.0
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "PROJETO EM DESTAQUE",
+   "projetos": [
+    "adao-rosa-monteiro"
+   ],
+   "por": 2.0
+  },
+  {
+   "t": "lista",
+   "eyebrow": "NO SEU SITE, NUMA PÁGINA SÓ",
+   "itens": [
+    "Vídeos dos shows",
+    "Repertório e formatos",
+    "Botão para contratar"
+   ],
+   "dur": 3.4
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Seu show merece",
+    "um palco próprio."
+   ],
+   "ouro": [
+    1
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187",
+   "dur": 3.0
+  }
+ ]
+}
