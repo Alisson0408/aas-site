@@ -1,0 +1,15 @@
+{
+ "trilha": 0,
+ "capa_dur": 0.5,
+ "capa": {"eyebrow": "MITO DE SEXTA", "linhas": ["Entender de site", "não é o seu", "trabalho."], "ouro": [2], "selo": "VÍDEO DE 17s", "size": 100},
+ "cenas": [
+  {"t": "texto", "eyebrow": "COMEÇANDO O DIA COM ISSO?", "linhas": ["Domínio.", "Hospedagem.", "Código."], "ouro": [2], "sub": "Se essas palavras te travam, assista.", "dur": 2.6, "size": 104},
+  {"t": "mito", "eyebrow": "MITO", "mito": "Preciso entender de tecnologia.", "verdade": ["Você só precisa saber", "falar da sua marca."], "dur": 3.0},
+  {"t": "versus", "eyebrow": "O SEU ESFORÇO", "lados": [
+    {"rotulo": "Fazer sozinho", "pre": "você aprende", "grande": "Tudo", "itens": ["Domínio e layout", "Tentativa e erro"], "destaque": false},
+    {"rotulo": "Com a AAS", "pre": "você só", "grande": "Aprova", "itens": ["Até 4 rodadas de ajustes", "No ar em 7 dias"], "destaque": true}],
+   "rodape": "A tecnologia é com a gente.", "dur": 5.0},
+  {"t": "numero", "eyebrow": "E SE DER PROBLEMA?", "grande": "90 dias", "linhas": ["de garantia contra", "falhas e bugs."], "dur": 2.8},
+  {"t": "cta", "linhas": ["Peça seu orçamento", "no link da bio."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO", "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187", "dur": 3.2}
+ ]
+}

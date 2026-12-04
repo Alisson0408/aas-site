@@ -506,5 +506,19 @@
   "media_id": "17913846795664313",
   "arquivo": "midia/reel-2026-12-03-noite.mp4",
   "aprendizado": "Métricas antes de criar: insights indisponíveis — vidIQ com 0 créditos (renova em 11/12); conexão do Instagram ativa, publicação gratuita funcionou. Decisão pelo histórico: mantido o padrão que mais reteve (gancho afirmativo 'X não começa por Y' + capa_dur 0,5 + 16–18 s + versus na 2ª/3ª cena). Tema diferente do Reel da manhã (depender só do Instagram) e do carrossel (confiança/4 detalhes); seguindo o teste sugerido em 02/12, repeti o gancho de nicho agora com psicólogos (último conteúdo do nicho: carrossel 21/11). Melhorias concretas: dor emocional específica do cliente final do nicho (exposição/discrição) em vez de dor operacional; versus de COMPORTAMENTO do paciente ('Hesita' x 'Agenda'); prova com os 2 projetos do nicho saúde/autoconhecimento (Christian Gois, Vanessa Oliveira); cena de número com fato de preço (R$ 700, 7 dias, domínio e hospedagem) antes do CTA, ordem diferente do Reel da manhã (texto, versus, portfólio, número, CTA); legenda com pergunta de 1 toque ('presencial, online ou os dois?'). Trilha 2, 17,7 s. Correções na revisão: cena de número tinha 'a partir de · no ar em 7 dias' (leitura truncada) — 'a partir de' foi para o eyebrow; linha 'Domínio e hospedagem inclusos.' quase encostava na borda — virou 'Com domínio e hospedagem.'. Testar no próximo: quando voltarem os créditos (11/12), comparar retenção de gancho de nicho (gastronomia 02/12, psicólogos 03/12) x gancho geral; se nicho vencer, fazer artistas/músicos com Adão Rosa Monteiro."
+ },
+ {
+  "data": "2026-12-04",
+  "formato": "reel",
+  "turno": "manhã",
+  "pilar": "Mitos: 'preciso entender de tecnologia' — ângulo novo de sexta de manhã: palavras que travam (domínio, hospedagem, código) + 'você só aprova' + garantia de 90 dias",
+  "gancho": "Entender de site não é o seu trabalho.",
+  "link": null,
+  "status": "NÃO PUBLICADO — Instagram da AAS desconectado do vidIQ",
+  "arquivo": "midia/reel-2026-12-04-manha.mp4",
+  "url_midia": "https://aastecnologiaeditorial.com.br/midia/reel-2026-12-04-manha.mp4",
+  "legenda": "Entender de site não é o seu trabalho.\n\nDomínio, hospedagem, código: se essas palavras te travam na hora de pensar no seu site, respira.\nVocê só precisa saber falar da sua marca. O resto é com a AAS.\nVocê aprova cada etapa, com até 4 rodadas de ajustes, e o site fica no ar em 7 dias, com domínio e hospedagem inclusos.\nE se der problema? Garantia de 90 dias contra falhas e bugs.\n\nPeça seu orçamento pelo link na bio.\n\nQual dessas palavras mais te assusta: domínio, hospedagem ou código? Comenta aí.\n\n#criacaodesites #sitesprofissionais #paginadevendas #webdesign #presencadigital #empreendedorismo #marcapessoal",
+  "erro": "vidiq_instagram_my_post_analytics: 'Connected Instagram account was not found for this user.' vidiq_social_account_list (INSTAGRAM) lista só @achadinhosdoglow1 (29704305395819612); a conta da AAS (29530053906681574) não aparece. Não publicado em outra conta. É preciso reconectar o Instagram da AAS no vidIQ.",
+  "aprendizado": "Métricas antes de criar: vidIQ voltou a ter 20 créditos extras, mas os insights falharam porque a conta da AAS não está mais conectada no vidIQ (só outra conta aparece). Decisão pelo histórico: mantido o padrão que mais reteve (gancho afirmativo 'X não é Y' + capa_dur 0,5 + 16–18 s + versus). Pilar mito 'entender de tecnologia' fora dos últimos 10 posts (último 24/11, com 'quem faz o quê'); ângulo novo: 3 palavras que travam numa tela só, cena mito riscado (não usada nos últimos Reels) e versus de ESFORÇO ('Tudo' x 'Aprova'); objeção 'e se der problema' respondida com número (90 dias) antes do CTA. Trilha 0 (os últimos usaram 1 e 2), 17,1 s. Reel pronto e hospedado para publicar assim que a conexão voltar. Testar no próximo: com a conta reconectada e créditos, medir retenção deste 'mito + versus de esforço' x os versus de consequência/tempo."
  }
 ]
