@@ -1,0 +1,9 @@
+{"slides": [
+ {"t":"texto","eyebrow":"GARANTIA · SALVE PARA CONSULTAR","linhas":["O site ficou pronto.","Aí deu problema.","Quem resolve?"],"ouro":[2],"size":100,"sub":"O que a garantia de 90 dias cobre. Arraste."},
+ {"t":"check","eyebrow":"COBERTO 1 DE 4","sinal":"Falha de funcionamento","desc":"Algo parou de funcionar como foi entregue? A AAS corrige.","dica":"Próximo: o código."},
+ {"t":"check","eyebrow":"COBERTO 2 DE 4","sinal":"Bug no código entregue","desc":"Erro no que a AAS programou é responsabilidade da AAS.","dica":"Próximo: os links."},
+ {"t":"check","eyebrow":"COBERTO 3 DE 4","sinal":"Link quebrado","desc":"Botão que não abre, página que não carrega: corrigido.","dica":"Próximo: o combinado."},
+ {"t":"check","eyebrow":"COBERTO 4 DE 4","sinal":"Fora do combinado","desc":"Entregou diferente do escopo? Ajustamos ao que foi combinado.","dica":"E antes da entrega?"},
+ {"t":"lista","eyebrow":"ANTES DA ENTREGA","itens":["4 rodadas de alterações","No ar em 7 dias","Domínio incluso","Hospedagem inclusa","Pix ou cartão de crédito"]},
+ {"t":"cta","linhas":["Contrate com","tranquilidade."],"botao":"PEÇA SEU ORÇAMENTO","rodape":"Garantia de 90 dias  ·  no ar em 7 dias"}
+]}

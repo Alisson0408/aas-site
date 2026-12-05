@@ -548,5 +548,27 @@
   "legenda": "Sua marca cresceu. Sua vitrine acompanhou?\n\nSábado é um bom dia para olhar o negócio de fora e planejar o próximo passo.\n3 sinais de que chegou a hora de um site:\n1. Você responde tudo no direct, todo dia.\n2. Te indicam, a pessoa pesquisa seu nome e só acha um perfil.\n3. Seu trabalho evoluiu, mas a vitrine continua a mesma.\nNa AAS, seu site fica no ar em 7 dias, com domínio e hospedagem inclusos, e você aprova cada etapa.\n\nPlaneje hoje. Peça seu orçamento pelo link na bio.\n\nQual desses sinais você reconheceu no seu negócio? Comenta o número.\n\n#criacaodesites #sitesprofissionais #paginadevendas #webdesign #presencadigital #empreendedorismo #planejamento #marcapessoal",
   "erro": "12h13 UTC (09h13 BRT): vidiq_social_account_list (INSTAGRAM) lista só @achadinhosdoglow1 (29704305395819612); a conta da AAS (29530053906681574) não aparece. Não publicado em outra conta. É preciso reconectar o Instagram da AAS no vidIQ.",
   "aprendizado": "Métricas antes de criar: indisponíveis — conta da AAS desconectada do vidIQ (3º turno seguido). Decisão pelo histórico: mantido capa_dur 0,5 e 16–18 s (16,7 s), mas troquei a estrutura: em vez do gancho 'X não é Y' + versus (usado em quase todos os Reels recentes), testei gancho-pergunta em duas partes ('Sua marca cresceu. Sua vitrine ficou para trás?') + 3 cenas check numeradas ('SINAL 1 DE 3'), que criam curiosidade de contagem e não aparecem em Reel desde 20/11. Pilar 'sinais' fora dos últimos 10 (último 26/11). Tom de fim de semana: 'Sábado de planejar' e CTA 'Planeje hoje. Comece na segunda.' + legenda pedindo para comentar o número do sinal (comentário fácil). Trilha 2 (ontem 0 e 1). Correções na revisão: quebras de linha ruins ('O / link, não', 'não te / acham') resolvidas com size 96 e frases reescritas; selo ajustado de 18s para 17s (duração real). Fila para publicar quando a conexão voltar: 04/12 manhã, 04/12 noite, 05/12 manhã. Testar no próximo: comparar retenção do formato 'contagem de sinais' com o versus assim que houver insights."
+ },
+ {
+  "data": "2026-12-05",
+  "formato": "carrossel",
+  "turno": "carrossel 10h",
+  "pilar": "Garantia de 90 dias (objeção 'e se der problema depois de pronto?') — ângulo novo: checklist salvável do que a garantia cobre, 1 item por slide (falha de funcionamento, bug no código, link quebrado, fora do escopo) + o que vem antes da entrega",
+  "gancho": "O site ficou pronto. Aí deu problema. Quem resolve?",
+  "link": null,
+  "status": "NÃO PUBLICADO — Instagram da AAS desconectado do vidIQ",
+  "arquivo": "midia/carrossel-2026-12-05/",
+  "url_midia": [
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-05/slide-01.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-05/slide-02.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-05/slide-03.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-05/slide-04.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-05/slide-05.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-05/slide-06.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-05/slide-07.jpg"
+  ],
+  "legenda": "O site ficou pronto. Aí deu problema. Quem resolve?\n\nNa AAS, a resposta está na garantia de 90 dias. Ela cobre:\n1. Falhas de funcionamento.\n2. Bugs no código entregue.\n3. Links quebrados.\n4. Desvios do escopo combinado.\nE antes da entrega você ainda tem 4 rodadas de alterações, domínio e hospedagem inclusos e o site no ar em 7 dias.\n\nSalve para consultar antes de contratar qualquer site. Peça seu orçamento pelo link na bio.\n\nO que mais te preocupa ao contratar um site? Comenta aí.\n\n#criacaodesites #sitesprofissionais #paginadevendas #webdesign #presencadigital #garantia #empreendedorismo #marcapessoal",
+  "erro": "05/12 ~10h BRT: vidiq_social_account_list (INSTAGRAM) lista só @achadinhosdoglow1 (29704305395819612); a conta da AAS (29530053906681574) não aparece. Não publicado em outra conta. É preciso reconectar o Instagram da AAS no vidIQ.",
+  "aprendizado": "Métricas antes de criar: indisponíveis — conta da AAS desconectada do vidIQ (4º turno seguido). Tema diferente do Reel da manhã (sinais); pilar garantia fora dos últimos 10 (último 19/11). Melhoria sobre o carrossel de 03/12: em vez do versus (usado lá e em muitos Reels), checklist 'COBERTO 1 DE 4' com cenas check — conteúdo de referência para salvar ('salve para consultar') e que derruba a objeção 'e se der problema'; capa em 3 tempos com curiosidade aberta (resposta só nos slides); cada slide puxa o próximo; slide extra com fatos de antes da entrega. Correção na revisão: 'Domínio e hospedagem inclusos' passava da linha do item na lista — dividido em dois itens. Fila para publicar quando a conexão voltar: 04/12 manhã, 04/12 noite, 05/12 manhã, 05/12 carrossel. Testar: salvamentos do checklist 'check' x versus quando houver insights."
  }
 ]
