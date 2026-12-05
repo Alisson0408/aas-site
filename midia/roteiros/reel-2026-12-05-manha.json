@@ -1,0 +1,66 @@
+{
+ "trilha": 2,
+ "capa_dur": 0.5,
+ "capa": {
+  "eyebrow": "SÁBADO DE PLANEJAR",
+  "linhas": [
+   "Sua marca cresceu.",
+   "Sua vitrine",
+   "ficou para trás?"
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "3 SINAIS EM 17s",
+  "size": 96
+ },
+ "cenas": [
+  {
+   "t": "check",
+   "eyebrow": "SINAL 1 DE 3",
+   "sinal": "Você responde tudo no direct.",
+   "desc": "Preço, como funciona, onde fica. Todo dia, a mesma resposta.",
+   "dica": "Um site responde por você.",
+   "size": 96
+  },
+  {
+   "t": "check",
+   "eyebrow": "SINAL 2 DE 3",
+   "sinal": "Te indicam. Ninguém te acha.",
+   "desc": "A pessoa pesquisa seu nome e encontra só um perfil.",
+   "dica": "Indicação merece um endereço.",
+   "size": 96
+  },
+  {
+   "t": "check",
+   "eyebrow": "SINAL 3 DE 3",
+   "sinal": "Seu trabalho evoluiu. O link, não.",
+   "desc": "Você melhorou o serviço, mas a vitrine é a mesma de antes.",
+   "dica": "Seu próximo passo pode ser este.",
+   "size": 96
+  },
+  {
+   "t": "numero",
+   "eyebrow": "DO PLANO AO AR",
+   "grande": "7 dias",
+   "linhas": [
+    "Domínio e hospedagem inclusos.",
+    "Você aprova cada etapa."
+   ],
+   "dur": 3.0
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Planeje hoje.",
+    "Comece na segunda."
+   ],
+   "ouro": [
+    1
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187",
+   "dur": 3.0
+  }
+ ]
+}
