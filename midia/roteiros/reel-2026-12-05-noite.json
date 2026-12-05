@@ -1,0 +1,62 @@
+{
+ "trilha": 0,
+ "capa_dur": 0.5,
+ "capa": {
+  "eyebrow": "SITE OU PÁGINA?",
+  "linhas": [
+   "R$ 600 ou R$ 700?",
+   "Uma pergunta",
+   "decide."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "RESPOSTA EM 16s",
+  "size": 100
+ },
+ "cenas": [
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 1 DE 2",
+   "pergunta": "Quer vender uma oferta?",
+   "porque": "Um curso, uma consultoria, um serviço principal.",
+   "rotulo": "ENTÃO É",
+   "resposta": "Página de vendas",
+   "sub": "a partir de R$ 600",
+   "dur": 4.4
+  },
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 2 DE 2",
+   "pergunta": "Ou mostrar a marca toda?",
+   "porque": "Quem você é, seus serviços, seu trabalho e seu contato.",
+   "rotulo": "ENTÃO É",
+   "resposta": "Site institucional",
+   "sub": "a partir de R$ 700",
+   "dur": 4.4
+  },
+  {
+   "t": "numero",
+   "eyebrow": "NOS DOIS CASOS",
+   "grande": "7 dias",
+   "linhas": [
+    "Domínio e hospedagem inclusos.",
+    "4 rodadas de alterações."
+   ],
+   "dur": 3.2
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Ainda na dúvida?",
+    "Me conta o seu negócio."
+   ],
+   "ouro": [
+    1
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187",
+   "dur": 3.4
+  }
+ ]
+}
