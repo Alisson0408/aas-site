@@ -1,0 +1,18 @@
+{
+ "trilha": 2,
+ "capa_dur": 0.5,
+ "capa": {
+  "eyebrow": "ANTES DE FECHAR",
+  "linhas": ["Orçamento de site:", "o preço é só", "metade da conta."],
+  "ouro": [2],
+  "selo": "VÍDEO DE 18s",
+  "size": 100
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "A OUTRA METADE", "linhas": ["O que vem", "junto com", "esse preço?"], "ouro": [2], "dur": 2.8},
+  {"t": "lista", "eyebrow": "INCLUSO NA AAS", "itens": ["Domínio incluso", "Hospedagem inclusa", "Entrega em 7 dias", "4 rodadas de alterações", "Garantia de 90 dias"], "dur": 5.4},
+  {"t": "numero", "eyebrow": "SITE A PARTIR DE", "grande": "R$ 700", "linhas": ["com tudo isso dentro.", "Pix ou cartão."], "dur": 3.4},
+  {"t": "texto", "eyebrow": "NA HORA DE COMPARAR", "linhas": ["Compare o que", "vem dentro,", "não só o número."], "ouro": [2], "dur": 2.8},
+  {"t": "cta", "linhas": ["Veja o que cabe", "no seu projeto."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO", "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187", "dur": 3.4}
+ ]
+}
