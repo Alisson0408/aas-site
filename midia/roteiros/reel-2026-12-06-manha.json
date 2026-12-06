@@ -1,0 +1,17 @@
+{
+ "trilha": 1,
+ "capa_dur": 0.5,
+ "capa": {
+  "eyebrow": "DOMINGO DE PLANEJAR",
+  "linhas": ["Domingo que vem,", "seu site pode", "estar no ar."],
+  "ouro": [2],
+  "selo": "BASTIDORES EM 17s",
+  "size": 100
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "O PRÓXIMO PASSO", "linhas": ["Planejar o negócio", "também é decidir", "onde te encontram."], "ouro": [2], "dur": 3.0},
+  {"t": "passos", "eyebrow": "BASTIDORES · 7 DIAS", "itens": [["Descoberta", "Sua marca e seu público."], ["Criação", "O site ganha forma."], ["Refinamento", "Até 4 rodadas de ajustes."], ["Publicação", "Domínio e hospedagem inclusos."]], "dur": 5.2},
+  {"t": "portfolio", "eyebrow": "PROJETOS EM DESTAQUE", "projetos": ["vanessa-oliveira", "denise-resende", "mesa-rosa"], "por": 1.4},
+  {"t": "cta", "linhas": ["Hoje você planeja.", "A gente constrói."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO", "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187", "dur": 3.4}
+ ]
+}
