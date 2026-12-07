@@ -57,7 +57,11 @@ O Alisson pediu DOIS Reels por dia.
 1. `git -C <repo> pull`. Leia `_automacao/historico.json` e escolha o tema (pilar + ângulo novo).
 2. Escreva o roteiro JSON (formatos em `_automacao/motor.py`, docstring do topo). Regras:
    - Reel: gancho forte na 1ª cena (pergunta ou dor), 4–6 cenas, termine com cena `cta`.
-     Use `"trilha": N` variando 0, 1, 2. Total 15–25 s.
+     Use `"trilha": N` variando 0, 1, 2. Total 25–40 s.
+   - **TEMPO DE LEITURA (reclamação de clientes: Reels rápidos demais):** cena de texto com no mínimo 5 s;
+     cena `lista` com 2,2 s por item e `"passo": 1.3`; `portfolio` com `"por": 5.0`; `cta` com 5,5 s; `capa_dur` 1.5.
+     Regra geral: cada cena precisa dar tempo de ler o texto duas vezes, sem pressa.
+   - **RODAPÉ OBRIGATÓRIO:** todo Reel leva `"rodape": "Saiba mais: clique no link da bio"`.
    - Carrossel: slide 1 = capa com promessa; último = `cta`; 5–7 slides.
    - Português do Brasil, frases curtas, tom premium, sem emojis no criativo.
 3. Gere: `python3 _automacao/motor.py reel roteiro.json midia/reel-AAAA-MM-DD.mp4`

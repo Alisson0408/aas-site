@@ -9,7 +9,7 @@ Uso:
 Roteiro de Reel: {"cenas": [ ... ]}  — tipos de cena:
   {"t":"texto","eyebrow":"...","linhas":["...","..."],"ouro":[indices],"dur":3.2}
   {"t":"portfolio","eyebrow":"PROJETOS EM DESTAQUE","projetos":["adao-rosa-monteiro",...],"por":1.4}
-  {"t":"lista","eyebrow":"...","itens":["...","..."],"dur":4.6}
+  {"t":"lista","eyebrow":"...","itens":["...","..."],"dur":4.6,"passo":0.4}  (passo = intervalo entre itens, em s)
   {"t":"numero","eyebrow":"...","grande":"R$ 600","linhas":["...","..."],"dur":3.2}
   {"t":"passos","eyebrow":"...","itens":[["Descoberta","texto curto"],...],"dur":5}
   {"t":"mito","eyebrow":"MITO 1 DE 3","mito":"...","destaque":"R$ 600","verdade":["...","..."]}  (destaque opcional)
@@ -20,6 +20,7 @@ Roteiro de Reel: {"cenas": [ ... ]}  — tipos de cena:
   {"t":"pergunta","eyebrow":"PERGUNTA 1 DE 5","pergunta":"...","porque":"por que perguntar","rotulo":"NA AAS","resposta":"R$ 600","sub":"linha menor opcional"}
   {"t":"cta","linhas":["Sua marca merece","ser extraordinária."],"botao":"PEÇA SEU ORÇAMENTO","dur":3.4}
 TEMA (opcional): {"tema":{"acc":[r,g,b],"acc2":[...],"texto":[...],"muted":[...],"bg":[...],"glow":[...],"linha":[...],"btn_txt":[...]}} — cores do projeto.
+RODAPÉ (opcional): {"rodape":"Saiba mais: clique no link da bio"} — selo fixo em todas as cenas (menos capa e cta).
 CAPA (obrigatória, vira o 1º quadro do Reel e a miniatura no feed):
   {"capa":{"eyebrow":"...","linhas":["...","..."],"ouro":[1],"selo":"VÍDEO DE 20s"}}  — sem "capa", usa a 1ª cena já montada.
   "capa_dur": 0.5  (opcional, padrão 1.0 s) — tempo da capa parada no início; a capa continua sendo o 1º quadro.
@@ -152,7 +153,7 @@ def cena_lista(T, c, s, dur, fo, cy):
     y0 = cy - n * gap / 2
     T.eyebrow(y0 - 120, c.get('eyebrow', ''), ease(s / .4) * fo)
     for k, it in enumerate(itens):
-        a = ease((s - .3 - k * .4) / .45) * fo
+        a = ease((s - .3 - k * c.get('passo', .4)) / .45) * fo
         if a <= 0: continue
         L, d = T.layer(); y = y0 + k * gap; x0 = 130 + (1 - a) * 40
         f = font(MED, 52 if len(it) < 30 else 44)
@@ -388,6 +389,13 @@ def desenhar_capa(rot, W=1080, H=1920):
     T.put(L)
     return T.img.convert('RGB')
 
+# ---------------- RODAPÉ FIXO (chamada para o link da bio, acima da área coberta pela legenda do Instagram) ----------------
+def desenhar_rodape(T, txt, a, y=1470):
+    if a <= 0 or not txt: return
+    L, d = T.layer(); f = font(SEMI, 34); w = d.textlength(txt, font=f); pw = w + 110; x = (T.W - pw) / 2
+    d.rounded_rectangle((x, y, x + pw, y + 78), 39, fill=BG + (int(200 * a),), outline=GOLD + (int(255 * a),), width=3)
+    d.text((x + 55, y + 19), txt, font=f, fill=GOLD2 + (int(255 * a),)); T.put(L)
+
 # ---------------- REEL ----------------
 def reel(rot, saida):
     W, H, FPS = 1080, 1920, 30
@@ -414,17 +422,19 @@ def reel(rot, saida):
             T.eyebrow(170, c.get('eyebrow', 'PROJETOS EM DESTAQUE'), ease(s / .5) * fo)
             seg = c.get('por', 1.4); projs = c['projetos']
             k = min(len(projs) - 1, int(s / seg)); u = (s - k * seg) / seg; last = k == len(projs) - 1
-            ph = celular(projs[k])
+            ph = celular(projs[k], 480, 857) if rot.get('rodape') else celular(projs[k])
             xin = (1 - ease(u / .25)) * 700; xout = 0 if last else ease((u - .85) / .15) * -700
             sc = 1 + .04 * min(u, 1.4)
             p2 = ph.resize((int(ph.size[0] * sc), int(ph.size[1] * sc)), Image.BILINEAR)
             if fo < 1: p2.putalpha(p2.getchannel('A').point(lambda v: int(v * fo)))
-            T.img.alpha_composite(p2, (int((W - p2.size[0]) / 2 + xin + xout), 300))
+            T.img.alpha_composite(p2, (int((W - p2.size[0]) / 2 + xin + xout), 250 if rot.get('rodape') else 300))
             la = ease((u - .15) / .2) * (1 if last else 1 - ease((u - .85) / .15)) * fo
             cat, nome = PROJETOS[projs[k]]
-            T.eyebrow(1500, cat, la); T.centro(1545, nome, font(SERIF, 76), CREAM, la)
+            ny = 1265 if rot.get('rodape') else 1500
+            T.eyebrow(ny, cat, la); T.centro(ny + 45, nome, font(SERIF, 76), CREAM, la)
         else:
-            CENAS[c['t']](T, c, s, d, fo, H / 2)
+            CENAS[c['t']](T, c, s, d, fo, H / 2 - (40 if rot.get('rodape') else 0))
+        if c['t'] != 'cta': desenhar_rodape(T, rot.get('rodape'), ease((tt - CAPA) / .6))
         out = T.img.convert('RGB')
         if tt < CAPA:
             out = Image.blend(capa, out, kf)
