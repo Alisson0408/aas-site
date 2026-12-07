@@ -19,6 +19,7 @@ Roteiro de Reel: {"cenas": [ ... ]}  — tipos de cena:
   {"t":"escolha","eyebrow":"PERGUNTA 1 DE 4","pergunta":"...","opcoes":[{"letra":"A","rotulo":"página","texto":"..."},{...}],"dica":"...","certa":0}  (certa = índice do cartão com contorno dourado)
   {"t":"pergunta","eyebrow":"PERGUNTA 1 DE 5","pergunta":"...","porque":"por que perguntar","rotulo":"NA AAS","resposta":"R$ 600","sub":"linha menor opcional"}
   {"t":"cta","linhas":["Sua marca merece","ser extraordinária."],"botao":"PEÇA SEU ORÇAMENTO","dur":3.4}
+TEMA (opcional): {"tema":{"acc":[r,g,b],"acc2":[...],"texto":[...],"muted":[...],"bg":[...],"glow":[...],"linha":[...],"btn_txt":[...]}} — cores do projeto.
 CAPA (obrigatória, vira o 1º quadro do Reel e a miniatura no feed):
   {"capa":{"eyebrow":"...","linhas":["...","..."],"ouro":[1],"selo":"VÍDEO DE 20s"}}  — sem "capa", usa a 1ª cena já montada.
   "capa_dur": 0.5  (opcional, padrão 1.0 s) — tempo da capa parada no início; a capa continua sendo o 1º quadro.
@@ -31,6 +32,15 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(AQUI) + '/'
 GOLD = (212, 175, 112); GOLD2 = (236, 206, 150); CREAM = (243, 236, 224)
 MUTED = (168, 160, 148); BG = (9, 9, 12)
+GLOW = (120, 88, 40); LINHA = (60, 48, 30); BTN_TXT = (22, 17, 10)
+
+def aplicar_tema(t):
+    """Tema de cores por projeto: {"acc","acc2","texto","muted","bg","glow","linha","btn_txt"} em [r,g,b]."""
+    global GOLD, GOLD2, CREAM, MUTED, BG, GLOW, LINHA, BTN_TXT
+    if not t: return
+    g = lambda k, d: tuple(t[k]) if k in t else d
+    GOLD, GOLD2, CREAM, MUTED = g('acc', GOLD), g('acc2', GOLD2), g('texto', CREAM), g('muted', MUTED)
+    BG, GLOW, LINHA, BTN_TXT = g('bg', BG), g('glow', GLOW), g('linha', LINHA), g('btn_txt', BTN_TXT)
 SERIF = '/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf'
 SERIF_I = '/usr/share/fonts/truetype/crosextra/Caladea-Italic.ttf'
 BOLD = '/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf'
@@ -46,6 +56,7 @@ PROJETOS = {
     'mesa-rosa': ('GASTRONOMIA · CATÁLOGO', 'Mesa Rosa'),
     'denise-resende': ('MARCA PESSOAL · DIGITAL', 'Denise Resende'),
     'brasa-burger': ('GASTRONOMIA · HAMBURGUERIA', 'Brasa Burger'),
+    'jazz-quilombola': ('MÚSICA · SOUL, FUNK, BLUES E JAZZ', 'Jazz de Quilombolas'),
 }
 
 _F = {}
@@ -64,9 +75,9 @@ def fundo(W, H, seed=0):
     else:
         d.ellipse((W * .2, -H * .2, W * 1.3, H * .5), fill=65); d.ellipse((-W * .4, H * .6, W * .7, H * 1.2), fill=40)
     g = g.filter(ImageFilter.GaussianBlur(W * .2))
-    bg = Image.composite(Image.new('RGB', (W, H), (120, 88, 40)), bg, g)
+    bg = Image.composite(Image.new('RGB', (W, H), GLOW), bg, g)
     d = ImageDraw.Draw(bg)
-    for i in range(3): d.line((-100 + i * 6, H * .78 + i * 3, W + 200, H * .47 + i * 3), fill=(60, 48, 30), width=1)
+    for i in range(3): d.line((-100 + i * 6, H * .78 + i * 3, W + 200, H * .47 + i * 3), fill=LINHA, width=1)
     return bg
 
 class Tela:
@@ -183,7 +194,7 @@ def cena_cta(T, c, s, dur, fo, cy):
         L, d = T.layer(); txt = c.get('botao', 'PEÇA SEU ORÇAMENTO'); f = font(SEMI, 40)
         bw = max(640, d.textlength(txt, font=f) + 120); bh = 120; bx = (W - bw) / 2; by = cy + 90
         d.rounded_rectangle((bx, by, bx + bw, by + bh), 6, fill=GOLD + (int(255 * a3),))
-        tw = d.textlength(txt, font=f); d.text(((W - tw) / 2, by + 36), txt, font=f, fill=(22, 17, 10, int(255 * a3)))
+        tw = d.textlength(txt, font=f); d.text(((W - tw) / 2, by + 36), txt, font=f, fill=BTN_TXT + (int(255 * a3),))
         T.put(L)
         T.centro(cy + 250, c.get('rodape', 'Link na bio  ·  aastecnologiaeditorial.com.br'), font(REG, 34), MUTED, a3)
 
@@ -475,5 +486,6 @@ def carrossel(rot, pasta):
 if __name__ == '__main__':
     modo, rp, saida = sys.argv[1], sys.argv[2], sys.argv[3]
     rot = json.load(open(rp, encoding='utf-8'))
+    aplicar_tema(rot.get('tema'))
     if modo == 'reel': print('reel', reel(rot, saida), 's')
     else: print('\n'.join(carrossel(rot, saida)))

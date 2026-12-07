@@ -1,0 +1,83 @@
+{
+ "tema": {
+  "acc": [
+   214,
+   178,
+   110
+  ],
+  "acc2": [
+   232,
+   188,
+   104
+  ],
+  "bg": [
+   10,
+   8,
+   6
+  ],
+  "glow": [
+   120,
+   84,
+   36
+  ]
+ },
+ "trilha": 0,
+ "capa_dur": 0.8,
+ "capa": {
+  "eyebrow": "PROJETO EM DESTAQUE",
+  "linhas": [
+   "Um pianista,",
+   "um palco,",
+   "um site à altura."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "SÉRIE PROJETOS AAS",
+  "size": 104
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "O DESAFIO",
+   "linhas": [
+    "Contratante decide",
+    "em poucos minutos."
+   ],
+   "ouro": [
+    1
+   ],
+   "sub": "Precisa ver, ouvir e pedir a data.",
+   "dur": 3.0,
+   "size": 100
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "CRIADO PELA AAS",
+   "projetos": [
+    "adao-rosa-monteiro"
+   ],
+   "por": 3.4
+  },
+  {
+   "t": "lista",
+   "eyebrow": "O QUE O SITE ENTREGA",
+   "itens": [
+    "Vídeo do artista em destaque",
+    "Agenda e formatos de show",
+    "Trajetória e palcos",
+    "Data consultada no WhatsApp"
+   ],
+   "dur": 4.8
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Seu talento merece",
+    "um palco digital."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "dur": 3.6
+  }
+ ]
+}

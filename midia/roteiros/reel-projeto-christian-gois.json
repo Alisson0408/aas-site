@@ -1,0 +1,103 @@
+{
+ "tema": {
+  "acc": [
+   40,
+   112,
+   52
+  ],
+  "acc2": [
+   96,
+   146,
+   44
+  ],
+  "texto": [
+   28,
+   48,
+   32
+  ],
+  "muted": [
+   98,
+   114,
+   98
+  ],
+  "bg": [
+   248,
+   247,
+   238
+  ],
+  "glow": [
+   192,
+   220,
+   160
+  ],
+  "linha": [
+   214,
+   224,
+   198
+  ],
+  "btn_txt": [
+   255,
+   255,
+   250
+  ]
+ },
+ "trilha": 0,
+ "capa_dur": 0.8,
+ "capa": {
+  "eyebrow": "PROJETO EM DESTAQUE",
+  "linhas": [
+   "Acolhimento",
+   "começa antes",
+   "da primeira sessão."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "SÉRIE PROJETOS AAS",
+  "size": 104
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "O DESAFIO",
+   "linhas": [
+    "Terapia exige",
+    "confiança."
+   ],
+   "ouro": [
+    1
+   ],
+   "sub": "O site acolhe já no primeiro clique.",
+   "dur": 3.0,
+   "size": 100
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "CRIADO PELA AAS",
+   "projetos": [
+    "christian-gois"
+   ],
+   "por": 3.4
+  },
+  {
+   "t": "lista",
+   "eyebrow": "O QUE O SITE ENTREGA",
+   "itens": [
+    "Quem é a profissional",
+    "Áreas de atuação",
+    "Abordagens explicadas",
+    "Agendar conversa no WhatsApp"
+   ],
+   "dur": 4.8
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Seu cuidado merece",
+    "uma presença serena."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "dur": 3.6
+  }
+ ]
+}

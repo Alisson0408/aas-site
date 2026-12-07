@@ -1,0 +1,103 @@
+{
+ "tema": {
+  "acc": [
+   104,
+   142,
+   255
+  ],
+  "acc2": [
+   126,
+   164,
+   255
+  ],
+  "texto": [
+   240,
+   244,
+   255
+  ],
+  "muted": [
+   162,
+   172,
+   214
+  ],
+  "bg": [
+   5,
+   8,
+   36
+  ],
+  "glow": [
+   40,
+   72,
+   235
+  ],
+  "linha": [
+   40,
+   52,
+   124
+  ],
+  "btn_txt": [
+   255,
+   255,
+   255
+  ]
+ },
+ "trilha": 0,
+ "capa_dur": 0.8,
+ "capa": {
+  "eyebrow": "PROJETO EM DESTAQUE",
+  "linhas": [
+   "A ancestralidade",
+   "africana",
+   "em cada nota."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "SÉRIE PROJETOS AAS",
+  "size": 104
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "O DESAFIO",
+   "linhas": [
+    "Soul, funk,",
+    "blues e jazz."
+   ],
+   "ouro": [
+    1
+   ],
+   "sub": "Com identidade quilombola.",
+   "dur": 3.0,
+   "size": 100
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "CRIADO PELA AAS",
+   "projetos": [
+    "jazz-quilombola"
+   ],
+   "por": 3.4
+  },
+  {
+   "t": "lista",
+   "eyebrow": "O QUE O SITE ENTREGA",
+   "itens": [
+    "Integrantes em destaque",
+    "Vídeos do grupo",
+    "Agenda aberta para shows",
+    "Consultar data em 1 toque"
+   ],
+   "dur": 4.8
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Sua música merece",
+    "um palco digital."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "dur": 3.6
+  }
+ ]
+}

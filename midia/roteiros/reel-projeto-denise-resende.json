@@ -1,0 +1,98 @@
+{
+ "tema": {
+  "acc": [
+   208,
+   166,
+   96
+  ],
+  "acc2": [
+   234,
+   198,
+   132
+  ],
+  "texto": [
+   242,
+   232,
+   226
+  ],
+  "muted": [
+   176,
+   158,
+   152
+  ],
+  "bg": [
+   14,
+   7,
+   9
+  ],
+  "glow": [
+   120,
+   28,
+   40
+  ],
+  "linha": [
+   78,
+   30,
+   36
+  ]
+ },
+ "trilha": 1,
+ "capa_dur": 0.8,
+ "capa": {
+  "eyebrow": "PROJETO EM DESTAQUE",
+  "linhas": [
+   "Mistério,",
+   "história e",
+   "presença digital."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "SÉRIE PROJETOS AAS",
+  "size": 104
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "O DESAFIO",
+   "linhas": [
+    "Uma marca única",
+    "pede um site único."
+   ],
+   "ouro": [
+    1
+   ],
+   "sub": "Nada de modelo pronto.",
+   "dur": 3.0,
+   "size": 100
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "CRIADO PELA AAS",
+   "projetos": [
+    "denise-resende"
+   ],
+   "por": 3.4
+  },
+  {
+   "t": "lista",
+   "eyebrow": "O QUE O SITE ENTREGA",
+   "itens": [
+    "Sobre, estudos e obra",
+    "Cursos em destaque",
+    "E-book na vitrine",
+    "Contato pelo WhatsApp"
+   ],
+   "dur": 4.8
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Sua marca merece",
+    "ser extraordinária."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "dur": 3.6
+  }
+ ]
+}

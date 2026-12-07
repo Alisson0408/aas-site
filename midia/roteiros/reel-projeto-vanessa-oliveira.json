@@ -1,0 +1,98 @@
+{
+ "tema": {
+  "acc": [
+   220,
+   172,
+   112
+  ],
+  "acc2": [
+   240,
+   204,
+   156
+  ],
+  "texto": [
+   247,
+   236,
+   242
+  ],
+  "muted": [
+   196,
+   168,
+   186
+  ],
+  "bg": [
+   22,
+   8,
+   20
+  ],
+  "glow": [
+   140,
+   40,
+   100
+  ],
+  "linha": [
+   90,
+   40,
+   78
+  ]
+ },
+ "trilha": 1,
+ "capa_dur": 0.8,
+ "capa": {
+  "eyebrow": "PROJETO EM DESTAQUE",
+  "linhas": [
+   "Autoconhecimento",
+   "com elegância",
+   "e propósito."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "SÉRIE PROJETOS AAS",
+  "size": 104
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "O DESAFIO",
+   "linhas": [
+    "Marca pessoal",
+    "é confiança."
+   ],
+   "ouro": [
+    1
+   ],
+   "sub": "A pessoa precisa sentir quem você é.",
+   "dur": 3.0,
+   "size": 100
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "CRIADO PELA AAS",
+   "projetos": [
+    "vanessa-oliveira"
+   ],
+   "por": 3.4
+  },
+  {
+   "t": "lista",
+   "eyebrow": "O QUE O SITE ENTREGA",
+   "itens": [
+    "Quem é Vanessa, logo de cara",
+    "Pilares do trabalho",
+    "Experiências oferecidas",
+    "Contato direto"
+   ],
+   "dur": 4.8
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Sua essência merece",
+    "uma vitrine à altura."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "dur": 3.6
+  }
+ ]
+}

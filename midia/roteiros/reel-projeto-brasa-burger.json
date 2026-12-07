@@ -1,0 +1,103 @@
+{
+ "tema": {
+  "acc": [
+   240,
+   60,
+   40
+  ],
+  "acc2": [
+   255,
+   152,
+   52
+  ],
+  "texto": [
+   255,
+   246,
+   238
+  ],
+  "muted": [
+   204,
+   172,
+   162
+  ],
+  "bg": [
+   16,
+   6,
+   5
+  ],
+  "glow": [
+   220,
+   64,
+   18
+  ],
+  "linha": [
+   100,
+   32,
+   20
+  ],
+  "btn_txt": [
+   255,
+   255,
+   255
+  ]
+ },
+ "trilha": 2,
+ "capa_dur": 0.8,
+ "capa": {
+  "eyebrow": "PROJETO EM DESTAQUE",
+  "linhas": [
+   "O fogo",
+   "tem sabor.",
+   "E tem site."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "SÉRIE PROJETOS AAS",
+  "size": 104
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "O DESAFIO",
+   "linhas": [
+    "Fome decide",
+    "rápido."
+   ],
+   "ouro": [
+    1
+   ],
+   "sub": "O cardápio tem que aparecer na hora.",
+   "dur": 3.0,
+   "size": 100
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "CRIADO PELA AAS",
+   "projetos": [
+    "brasa-burger"
+   ],
+   "por": 3.4
+  },
+  {
+   "t": "lista",
+   "eyebrow": "O QUE O SITE ENTREGA",
+   "itens": [
+    "Cardápio à vista",
+    "A essência da casa",
+    "A experiência Brasa",
+    "Botão Peça agora"
+   ],
+   "dur": 4.8
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Seu sabor merece",
+    "aparecer primeiro."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "dur": 3.6
+  }
+ ]
+}

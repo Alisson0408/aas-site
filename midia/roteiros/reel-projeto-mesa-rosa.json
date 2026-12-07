@@ -1,0 +1,103 @@
+{
+ "tema": {
+  "acc": [
+   128,
+   64,
+   40
+  ],
+  "acc2": [
+   200,
+   82,
+   110
+  ],
+  "texto": [
+   72,
+   40,
+   28
+  ],
+  "muted": [
+   134,
+   102,
+   86
+  ],
+  "bg": [
+   251,
+   244,
+   234
+  ],
+  "glow": [
+   244,
+   186,
+   190
+  ],
+  "linha": [
+   226,
+   200,
+   186
+  ],
+  "btn_txt": [
+   255,
+   250,
+   244
+  ]
+ },
+ "trilha": 2,
+ "capa_dur": 0.8,
+ "capa": {
+  "eyebrow": "PROJETO EM DESTAQUE",
+  "linhas": [
+   "O sabor de casa",
+   "também cabe",
+   "num site."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "SÉRIE PROJETOS AAS",
+  "size": 104
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "O DESAFIO",
+   "linhas": [
+    "Pedido pelo direct",
+    "se perde."
+   ],
+   "ouro": [
+    1
+   ],
+   "sub": "Cardápio claro facilita a encomenda.",
+   "dur": 3.0,
+   "size": 100
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "CRIADO PELA AAS",
+   "projetos": [
+    "mesa-rosa"
+   ],
+   "por": 3.4
+  },
+  {
+   "t": "lista",
+   "eyebrow": "O QUE O SITE ENTREGA",
+   "itens": [
+    "Cardápio organizado",
+    "A história da marca",
+    "Botão para encomendar",
+    "Pedido direto no WhatsApp"
+   ],
+   "dur": 4.8
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Sua cozinha merece",
+    "ser encontrada."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO",
+   "dur": 3.6
+  }
+ ]
+}
