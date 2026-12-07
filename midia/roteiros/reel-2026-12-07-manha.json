@@ -1,0 +1,17 @@
+{
+ "trilha": 0,
+ "capa_dur": 0.5,
+ "capa": {
+  "eyebrow": "SEGUNDA-FEIRA, 7H30",
+  "linhas": ["Hoje alguém vai", "pesquisar seu nome.", "O que vai achar?"],
+  "ouro": [2],
+  "selo": "PORTFÓLIO EM 15s",
+  "size": 96
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "ANTES DE TE CHAMAR", "linhas": ["Ele pesquisa.", "Compara.", "Decide rápido."], "ouro": [2], "sub": "E só chama quem passa confiança.", "dur": 3.2},
+  {"t": "portfolio", "eyebrow": "O QUE ELE PODERIA ENCONTRAR", "projetos": ["adao-rosa-monteiro", "christian-gois", "brasa-burger"], "por": 1.5},
+  {"t": "numero", "eyebrow": "DO BRIEFING AO AR", "grande": "7 dias", "linhas": ["Domínio e hospedagem", "já inclusos."], "dur": 3.2},
+  {"t": "cta", "linhas": ["Comece a semana", "sendo encontrado."], "ouro": [1], "botao": "VEJA O PORTFÓLIO NA BIO", "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187", "dur": 3.4}
+ ]
+}
