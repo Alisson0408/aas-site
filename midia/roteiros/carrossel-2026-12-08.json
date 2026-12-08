@@ -1,0 +1,9 @@
+{"slides":[
+ {"t":"texto","eyebrow":"ANTES DE CONTRATAR UM SITE","linhas":["Vai pagar","por um site?","Pergunte isto antes."],"ouro":[2],"size":100,"sub":"5 perguntas que evitam surpresa. Salve."},
+ {"t":"pergunta","eyebrow":"PERGUNTA 1 DE 5","pergunta":"Quanto custa, com valor fechado?","porque":"\"Depende\" não é orçamento. Peça um número antes de começar.","rotulo":"NA AAS","resposta":"A partir de R$ 600","sub":"Página de vendas. Site: a partir de R$ 700."},
+ {"t":"pergunta","eyebrow":"PERGUNTA 2 DE 5","pergunta":"Domínio e hospedagem estão inclusos?","porque":"É aqui que aparece a conta extra que ninguém comentou.","rotulo":"NA AAS","resposta":"Sim, os dois inclusos","sub":"Seu site no ar com endereço próprio."},
+ {"t":"pergunta","eyebrow":"PERGUNTA 3 DE 5","pergunta":"Quantas alterações eu posso pedir?","porque":"Você precisa saber quantas vezes pode ajustar antes da entrega.","rotulo":"NA AAS","resposta":"4 rodadas de ajustes","sub":"Tudo antes da entrega, até ficar com a sua cara."},
+ {"t":"pergunta","eyebrow":"PERGUNTA 4 DE 5","pergunta":"E se der problema depois de pronto?","porque":"Entregar o site não pode ser o fim do atendimento.","rotulo":"NA AAS","resposta":"Garantia de 90 dias","sub":"Falhas de funcionamento, bugs, links quebrados e desvios do escopo."},
+ {"t":"pergunta","eyebrow":"PERGUNTA 5 DE 5","pergunta":"Como eu faço o pagamento?","porque":"Forma de pagamento clara é sinal de processo organizado.","rotulo":"NA AAS","resposta":"Pix ou cartão de crédito","sub":"Cartão pela Kiwify."},
+ {"t":"cta","linhas":["Pergunte tudo.","A gente responde."],"botao":"PEÇA SEU ORÇAMENTO","rodape":"Site no ar em 7 dias  ·  link na bio"}
+]}
