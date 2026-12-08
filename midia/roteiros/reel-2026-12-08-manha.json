@@ -1,0 +1,18 @@
+{
+ "trilha": 2,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "TERÇA, 7H30",
+  "linhas": ["Fazer um site", "parece complicado?", "São só 4 etapas."],
+  "ouro": [2],
+  "selo": "VÍDEO DE 30s",
+  "size": 100
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "O QUE TODO MUNDO IMAGINA", "linhas": ["Termos técnicos.", "Meses de espera."], "ouro": [1], "sub": "Na AAS, o caminho é outro.", "dur": 5.5},
+  {"t": "passos", "eyebrow": "MÉTODO AAS", "itens": [["Descoberta", "você conta sobre a sua marca"], ["Criação", "o site ganha forma"], ["Refinamento", "até 4 rodadas de ajustes"], ["Publicação", "no ar, com domínio e hospedagem"]], "dur": 9.5},
+  {"t": "numero", "eyebrow": "DO INÍCIO AO AR", "grande": "7 dias", "linhas": ["E depois de pronto,", "garantia de 90 dias."], "dur": 5.5},
+  {"t": "cta", "linhas": ["O primeiro passo", "é uma conversa."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO NA BIO", "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187", "dur": 5.5}
+ ]
+}
