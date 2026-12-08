@@ -1,0 +1,96 @@
+{
+ "trilha": 0,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "MARCA PESSOAL",
+  "linhas": [
+   "Seu trabalho",
+   "é profundo.",
+   "O feed mostra",
+   "só um pedaço."
+  ],
+  "ouro": [
+   3
+  ],
+  "selo": "VÍDEO DE 35s",
+  "size": 96
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "MENTORAS, CONSULTORAS, TERAPEUTAS",
+   "linhas": [
+    "Quem te contrata",
+    "quer te entender antes."
+   ],
+   "ouro": [
+    1
+   ],
+   "sub": "E um post de cada vez não conta a história toda.",
+   "dur": 5.5
+  },
+  {
+   "t": "versus",
+   "eyebrow": "FEED X SITE",
+   "lados": [
+    {
+     "rotulo": "NO FEED",
+     "pre": "o cliente vê",
+     "grande": "Partes",
+     "itens": [
+      "Um post por vez",
+      "Some no meio de outros",
+      "Explica pouco"
+     ],
+     "destaque": false
+    },
+    {
+     "rotulo": "NO SITE",
+     "pre": "o cliente vê",
+     "grande": "Você",
+     "itens": [
+      "Sua história",
+      "Seu método",
+      "Como te contratar"
+     ],
+     "destaque": true
+    }
+   ],
+   "rodape": "O feed atrai. O site convence.",
+   "dur": 7.0
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "MARCA PESSOAL · PROJETOS EM DESTAQUE",
+   "projetos": [
+    "vanessa-oliveira",
+    "denise-resende"
+   ],
+   "por": 5.0
+  },
+  {
+   "t": "numero",
+   "eyebrow": "NA AAS",
+   "grande": "7 dias",
+   "linhas": [
+    "Do primeiro papo ao ar,",
+    "com domínio e hospedagem."
+   ],
+   "dur": 5.5
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Seu trabalho merece",
+    "ser visto por inteiro."
+   ],
+   "ouro": [
+    1
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO NA BIO",
+   "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187",
+   "dur": 5.5
+  }
+ ]
+}
