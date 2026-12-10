@@ -1,0 +1,24 @@
+{
+ "trilha": 0,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "ANTES DO PRIMEIRO CAFÉ",
+  "linhas": ["3 negócios.", "3 sites diferentes.", "Qual seria o seu?"],
+  "ouro": [2],
+  "selo": "VÍDEO DE 33s",
+  "size": 96
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "SITE NÃO É MODELO PRONTO",
+   "linhas": ["Cada marca pede", "um site com a cara dela."], "ouro": [1], "size": 90,
+   "sub": "Veja três projetos em destaque, de nichos diferentes.", "dur": 5.5},
+  {"t": "portfolio", "eyebrow": "PROJETOS EM DESTAQUE",
+   "projetos": ["christian-gois", "brasa-burger", "adao-rosa-monteiro"], "por": 5.0},
+  {"t": "numero", "eyebrow": "O SEU PODE SER O PRÓXIMO", "grande": "7 dias",
+   "linhas": ["Seu site entregue em 1 semana,", "com domínio e hospedagem."], "dur": 5.5},
+  {"t": "cta", "linhas": ["Veja mais projetos", "no link da bio."], "ouro": [1],
+   "botao": "PEÇA SEU ORÇAMENTO NA BIO",
+   "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187", "dur": 5.5}
+ ]
+}
