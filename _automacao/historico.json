@@ -870,5 +870,26 @@
   "legenda": "3 negócios. 3 sites diferentes. Qual seria o seu?\n\nUm psicanalista, uma hamburgueria e um músico não vendem do mesmo jeito.\nPor isso, cada site é pensado para a marca e para o cliente dela.\nChristian Gois, Brasa Burger e Adão Rosa Monteiro são alguns projetos em destaque da AAS.\nEntrega em 7 dias, com domínio e hospedagem inclusos.\n\nVeja mais projetos e peça seu orçamento pelo link na bio.\nQual é o seu nicho? Comenta aí.\n\n#criacaodesites #sitesprofissionais #paginadevendas #webdesign #presencadigital #portfolio #sitepersonalizado",
   "erro": "2026-12-10 manhã: vidiq_social_account_list (INSTAGRAM) lista só @achadinhosdoglow1 (29704305395819612, connectionActive false); a conta da AAS (29530053906681574) não aparece. Não publicado em outra conta. É preciso reconectar o Instagram da AAS no vidIQ. Sétimo turno seguido sem publicar.",
   "aprendizado": "Métricas antes de criar: indisponíveis (conta da AAS fora do vidIQ). Pilar Portfólio geral não aparecia em Reel de rotina desde a série de projetos de 07/12; diferente dos 2 Reels de ontem (confiança/Google e garantia). Melhorias: (1) primeira prova visual da semana — 3 sites reais em celular, de nichos diferentes, em vez de só texto; (2) gancho de identificação com pergunta aberta ('Qual seria o seu?') que puxa comentário de nicho; (3) CTA com motivo novo de clique: ver mais projetos no site; (4) frase do prazo reescrita para 'entregue em 1 semana' (fato exato da oferta). 33,6 s, trilha 0 (ontem: manhã 1, noite 2). Testar quando reconectar: Reel de prova (portfólio) x Reel de objeção em visitas ao perfil e cliques no link."
+ },
+ {
+  "data": "2026-12-10",
+  "formato": "carrossel",
+  "turno": "carrossel 10h",
+  "pilar": "Mitos (série 'Mito ou verdade') — ângulo novo de quinta: '4 frases que fazem você adiar o seu site' → caro (R$ 600/700), demora (7 dias + domínio/hospedagem), tecnologia (você só conta sobre a marca), e se não gostar (4 rodadas + garantia 90 dias) → 'Sem desculpa, só o próximo passo'",
+  "gancho": "4 frases que fazem você adiar o seu site.",
+  "link": null,
+  "status": "NÃO PUBLICADO — Instagram da AAS desconectado do vidIQ (conta 29530053906681574 não aparece na lista de contas; só aparece outra conta, inativa)",
+  "arquivo": "midia/carrossel-2026-12-10/",
+  "roteiro": "midia/roteiros/carrossel-2026-12-10.json",
+  "url_midia": [
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-10/slide-01.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-10/slide-02.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-10/slide-03.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-10/slide-04.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-10/slide-05.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-10/slide-06.jpg"
+  ],
+  "legenda": "4 frases que fazem você adiar o seu site. Qual delas você já disse?\n\nMito 1: \"Site é caro demais.\" Página de vendas a partir de R$ 600; site institucional a partir de R$ 700.\nMito 2: \"Demora meses.\" Na AAS, o site fica pronto em 7 dias, com domínio e hospedagem inclusos.\nMito 3: \"Não entendo de tecnologia.\" Você conta sobre a sua marca; a parte técnica fica com a gente.\nMito 4: \"E se eu não gostar?\" São 4 rodadas de ajustes antes da entrega e garantia de 90 dias depois.\n\nSalve este post para lembrar na próxima vez que pensar em adiar.\n\nPeça seu orçamento pelo link na bio. Ou chame no WhatsApp: (19) 98952-2187.\n\nQual dessas frases você já falou? Comenta o número aqui.\n\n#criacaodesites #sitesprofissionais #paginadevendas #webdesign #presencadigital #mitoouverdade #empreendedorismo",
+  "aprendizado": "Métricas antes de criar: indisponíveis (conta da AAS fora do vidIQ). Tema diferente do Reel da manhã (Portfólio). Melhorias sobre o carrossel de 08/12: (1) primeiro carrossel com a cena 'mito' (frase riscada + VERDADE com número grande), que mostra o contraste sem legenda; (2) a capa provoca identificação ('você já disse pelo menos uma') e a legenda pede para comentar o número, buscando comentários além de salvamentos; (3) derruba 4 objeções (preço, prazo, tecnologia, medo de não gostar) num post curto de 6 slides. Corrigido antes de gerar: 'vendas.' quebrava sozinho no slide 2. Testar quando reconectar: publicar os carrosséis pendentes (08/12 e 10/12) em dias diferentes e comparar salvamentos e comentários."
  }
 ]

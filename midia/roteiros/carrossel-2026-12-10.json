@@ -1,0 +1,8 @@
+{"slides":[
+ {"t":"texto","eyebrow":"MITO OU VERDADE","linhas":["4 frases que","fazem você adiar","o seu site."],"ouro":[2],"size":96,"sub":"Você já disse pelo menos uma. Arraste."},
+ {"t":"mito","eyebrow":"MITO 1 DE 4","mito":"\"Site é caro demais para o meu negócio.\"","destaque":"R$ 600","verdade":["Para começar, numa página de vendas.","Site institucional: a partir de R$ 700."]},
+ {"t":"mito","eyebrow":"MITO 2 DE 4","mito":"\"Fazer um site demora meses.\"","destaque":"7 dias","verdade":["É o prazo de entrega na AAS,","com domínio e hospedagem inclusos."]},
+ {"t":"mito","eyebrow":"MITO 3 DE 4","mito":"\"Eu não entendo nada de tecnologia.\"","destaque":"Nem precisa","verdade":["Você conta sobre a sua marca.","A parte técnica fica com a gente."]},
+ {"t":"mito","eyebrow":"MITO 4 DE 4","mito":"\"E se eu não gostar do resultado?\"","destaque":"4 rodadas","verdade":["de ajustes antes da entrega.","Depois, garantia de 90 dias."]},
+ {"t":"cta","linhas":["Sem desculpa,","só o próximo passo."],"botao":"PEÇA SEU ORÇAMENTO","rodape":"Pix ou cartão  ·  link na bio"}
+]}
