@@ -1,0 +1,19 @@
+{
+ "trilha": 2,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "ORÇAMENTO SEM SURPRESA",
+  "linhas": ["O preço do site", "é só o começo?"],
+  "ouro": [1],
+  "selo": "VÍDEO DE 29s",
+  "size": 104
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "A DÚVIDA DE QUEM VAI CONTRATAR", "linhas": ["Domínio, hospedagem,", "ajustes... é tudo à parte?"], "ouro": [1], "size": 80, "sub": "Na AAS, a resposta vem antes de você pagar.", "dur": 5.5},
+  {"t": "check", "eyebrow": "INCLUSO 1 DE 2", "sinal": "Domínio e hospedagem", "desc": "Seu endereço próprio e o site no ar.", "dica": "Já no valor do site.", "dur": 5.5},
+  {"t": "check", "eyebrow": "INCLUSO 2 DE 2", "sinal": "4 rodadas de alterações", "desc": "Você ajusta até ficar do seu jeito.", "dica": "Tudo antes da entrega.", "dur": 5.5},
+  {"t": "numero", "eyebrow": "SITE INSTITUCIONAL A PARTIR DE", "grande": "R$ 700", "linhas": ["No ar em 7 dias,", "com garantia de 90 dias."], "dur": 5.5},
+  {"t": "cta", "linhas": ["Preço claro.", "Sem surpresa depois."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO NA BIO", "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187", "dur": 5.5}
+ ]
+}
