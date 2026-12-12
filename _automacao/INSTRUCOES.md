@@ -32,7 +32,7 @@ O Alisson pediu DOIS Reels por dia.
 - **Garantia de 90 dias**: falhas de funcionamento, bugs no código entregue, links quebrados ou desvios do escopo combinado.
 - Método em 4 etapas: Descoberta, Criação, Refinamento, Publicação.
 - Alisson tem **mais de 5 anos na área de tecnologia**.
-- Portfólio (chaves do motor): adao-rosa-monteiro, vanessa-oliveira, christian-gois, mesa-rosa, denise-resende, brasa-burger.
+- Portfólio (chaves do motor): adao-rosa-monteiro, christian-gois, mesa-rosa, denise-resende, brasa-burger.
   **Estes são DESTAQUES, não o total.** O Alisson já criou muitos outros sites. Nunca escreva ou sugira que a AAS
   criou "6 sites" (nada de "6 marcas", "nossos 6 projetos", "todos os nossos trabalhos"). Use sempre "alguns projetos",
   "projetos em destaque", "seleção do portfólio". Não informe um total de projetos (não temos esse número confirmado).
