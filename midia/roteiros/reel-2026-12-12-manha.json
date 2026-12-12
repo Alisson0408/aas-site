@@ -1,0 +1,19 @@
+{
+ "trilha": 1,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "SÁBADO, DIA DE SHOW",
+  "linhas": ["Hoje tem show.", "E amanhã, quem vai", "te contratar?"],
+  "ouro": [2],
+  "selo": "VÍDEO DE 32s",
+  "size": 100
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "PARA QUEM VIVE DE PALCO", "linhas": ["Quem gostou do show", "vai pesquisar seu nome."], "ouro": [1], "size": 84, "sub": "E precisa achar como te contratar.", "dur": 5.5},
+  {"t": "portfolio", "eyebrow": "PROJETO EM DESTAQUE · MÚSICA", "projetos": ["adao-rosa-monteiro"], "por": 5.0},
+  {"t": "lista", "eyebrow": "NO SEU SITE, O CONTRATANTE VÊ", "itens": ["Sua história e repertório", "Fotos e vídeos dos shows", "Agenda de apresentações", "Botão direto para contratar"], "dur": 9.0, "passo": 1.3},
+  {"t": "numero", "eyebrow": "PLANEJE O PRÓXIMO PASSO", "grande": "R$ 700", "linhas": ["Site institucional no ar", "em 7 dias, com domínio", "e hospedagem inclusos."], "dur": 5.5},
+  {"t": "cta", "linhas": ["Seu talento merece", "um palco também online."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO NA BIO", "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187", "dur": 5.5}
+ ]
+}
