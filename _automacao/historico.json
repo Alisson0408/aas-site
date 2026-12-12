@@ -947,5 +947,27 @@
   "url_midia": "https://aastecnologiaeditorial.com.br/midia/reel-2026-12-12-manha.mp4",
   "legenda": "Hoje tem show. E amanhã, quem vai te contratar?\n\nSábado é dia de palco, mas também é um bom dia para planejar o próximo passo da carreira.\nQuem gostou do seu show vai pesquisar seu nome. E precisa achar como te contratar.\nNo site, o contratante vê sua história, repertório, fotos e vídeos, agenda e um botão direto para contratar.\nNo Reel: Adão Rosa Monteiro, projeto em destaque da AAS.\nSite institucional a partir de R$ 700, no ar em 7 dias, com domínio e hospedagem inclusos.\n\nPeça seu orçamento pelo link na bio.\nQual é o seu estilo musical? Comenta aí.\n\n#criacaodesites #sitesprofissionais #webdesign #presencadigital #siteparamusicos #musicoindependente #contratacaodeshows #carreiramusical",
   "aprendizado": "Métricas antes de criar: indisponíveis (conta da AAS fora do vidIQ). Tema diferente dos posts de ontem (site x página de vendas; gastronomia) e primeiro de hoje; nicho artistas/música nunca tinha sido tema de Reel de rotina (seguindo o 'testar amanhã' de ontem). Melhorias: (1) tom leve de fim de semana ligado ao momento real (sábado, dia de show) com o desejo de planejar o próximo passo; (2) ponto de vista do contratante, que torna a lista concreta; (3) prova única com 5 s de tela (Adão Rosa Monteiro), sem usar projetos fora do portfólio atual (Jazz de Quilombolas e Vanessa Oliveira não estão no index.html). 32,6 s. Testar no próximo: nicho terapeutas/psicólogos com o mesmo formato 'dor do nicho + prova do nicho', para comparar quando houver métricas."
+ },
+ {
+  "data": "2026-12-12",
+  "formato": "carrossel",
+  "turno": "carrossel 10h",
+  "pilar": "Bastidores: como um site é criado em 7 dias (série 'Bastidores da AAS') — ângulo novo de sábado: 'Do primeiro oi ao seu site no ar em 7 dias' → 1 slide por etapa do Método (Descoberta, Criação, Refinamento, Publicação) com o que o cliente ganha em cada uma (sua parte, sem modelo pronto, 4 rodadas, domínio e hospedagem) → 90 dias de garantia → 'Seu site pode estar no ar em 7 dias'",
+  "gancho": "Do primeiro “oi” ao seu site no ar em 7 dias.",
+  "link": null,
+  "status": "NÃO PUBLICADO — Instagram da AAS desconectado do vidIQ (conta 29530053906681574 não aparece na lista de contas em 12/12 carrossel; só aparece outra conta, inativa)",
+  "arquivo": "midia/carrossel-2026-12-12/",
+  "roteiro": "midia/roteiros/carrossel-2026-12-12.json",
+  "url_midia": [
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-12/slide-01.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-12/slide-02.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-12/slide-03.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-12/slide-04.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-12/slide-05.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-12/slide-06.jpg",
+   "https://aastecnologiaeditorial.com.br/midia/carrossel-2026-12-12/slide-07.jpg"
+  ],
+  "legenda": "Do primeiro \"oi\" ao seu site no ar em 7 dias. Veja o que acontece em cada etapa.\n\n1. Descoberta: entendemos seu negócio, seu público e seus objetivos. Sua parte é contar sobre a sua marca.\n2. Criação: desenhamos uma experiência alinhada à sua marca, sem modelo pronto.\n3. Refinamento: ajustamos os detalhes com você, com até 4 rodadas de alterações.\n4. Publicação: entregamos com domínio e hospedagem inclusos e orientamos os próximos passos.\nDepois da entrega, 90 dias de garantia contra falhas, bugs e links quebrados.\n\nPeça seu orçamento pelo link na bio. Pix ou cartão.\n\nQual etapa você achava que demorava mais? Comenta aí.\n\n#criacaodesites #sitesprofissionais #paginadevendas #webdesign #presencadigital #bastidores #sitepronto #empreendedorismo",
+  "aprendizado": "Métricas antes de criar: indisponíveis (conta da AAS fora do vidIQ desde 05/12). Tema diferente do Reel da manhã (artistas) e fora dos últimos 10 posts (bastidores não aparecia). Melhorias sobre o carrossel de 10/12: (1) primeiro carrossel em sequência de processo 'ETAPA X DE 4', que dá motivo natural para arrastar até o fim; (2) cada etapa usa o texto real do Método do site e fecha com um benefício concreto em dourado (sua parte, sem modelo pronto, 4 rodadas, domínio e hospedagem), derrubando as objeções 'demora' e 'dá trabalho'; (3) slide de garantia de 90 dias como prova antes do CTA; (4) legenda com pergunta simples para gerar comentário. Testar quando reconectar: comparar este (processo) com o de mitos (10/12) e o checklist (08/12) em salvamentos e visitas ao perfil; publicar a fila pendente em dias diferentes."
  }
 ]

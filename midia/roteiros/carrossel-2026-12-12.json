@@ -1,0 +1,9 @@
+{"slides":[
+ {"t":"texto","eyebrow":"BASTIDORES DA AAS","linhas":["Do primeiro “oi”","ao seu site no ar","em 7 dias."],"ouro":[2],"size":92,"sub":"O que acontece em cada etapa. Arraste."},
+ {"t":"check","eyebrow":"ETAPA 1 DE 4","sinal":"Descoberta","desc":"Entendemos seu negócio, seu público e seus objetivos.","dica":"Sua parte: contar sobre a sua marca."},
+ {"t":"check","eyebrow":"ETAPA 2 DE 4","sinal":"Criação","desc":"Desenhamos uma experiência alinhada à sua marca.","dica":"Nada de modelo pronto."},
+ {"t":"check","eyebrow":"ETAPA 3 DE 4","sinal":"Refinamento","desc":"Ajustamos os detalhes e validamos o projeto com você.","dica":"Até 4 rodadas de alterações."},
+ {"t":"check","eyebrow":"ETAPA 4 DE 4","sinal":"Publicação","desc":"Preparamos a entrega e orientamos os próximos passos.","dica":"Domínio e hospedagem inclusos."},
+ {"t":"numero","eyebrow":"E DEPOIS DA ENTREGA?","grande":"90 dias","linhas":["de garantia contra falhas,","bugs e links quebrados."]},
+ {"t":"cta","linhas":["Seu site pode estar","no ar em 7 dias."],"botao":"PEÇA SEU ORÇAMENTO","rodape":"Pix ou cartão  ·  link na bio"}
+]}
