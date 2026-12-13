@@ -1,0 +1,20 @@
+{
+ "trilha": 1,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "ANTES DA SEGUNDA-FEIRA",
+  "linhas": ["3 erros que fazem", "o cliente desistir", "de te chamar."],
+  "ouro": [1],
+  "selo": "VÍDEO DE 40s",
+  "size": 96
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "ACONTECE TODO DIA", "linhas": ["Ele te encontrou.", "Gostou do que viu.", "E foi embora."], "ouro": [2], "size": 84, "sub": "Quase sempre por um destes três erros.", "dur": 5.0},
+  {"t": "texto", "eyebrow": "ERRO 1 DE 3", "linhas": ["Link da bio", "que só abre", "o WhatsApp."], "ouro": [2], "size": 90, "sub": "Quem ainda está pesquisando não quer conversar agora.", "dur": 5.8},
+  {"t": "texto", "eyebrow": "ERRO 2 DE 3", "linhas": ["Seu melhor trabalho", "perdido", "no meio do feed."], "ouro": [1], "size": 84, "sub": "Ninguém rola meses de posts para te avaliar.", "dur": 5.8},
+  {"t": "texto", "eyebrow": "ERRO 3 DE 3", "linhas": ["Pesquisou seu nome", "no Google", "e não achou nada."], "ouro": [2], "size": 84, "sub": "Sem site, sua marca some na pesquisa.", "dur": 5.8},
+  {"t": "portfolio", "eyebrow": "A SAÍDA: UM SITE SEU", "projetos": ["christian-gois", "denise-resende"], "por": 5.0},
+  {"t": "cta", "linhas": ["Corrija os três", "com um só site."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO NA BIO", "rodape": "A partir de R$ 700  ·  no ar em 7 dias", "dur": 5.5}
+ ]
+}
