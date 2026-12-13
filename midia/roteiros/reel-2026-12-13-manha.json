@@ -1,0 +1,19 @@
+{
+ "trilha": 0,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "PLANO DE DOMINGO",
+  "linhas": ["Quer um site,", "mas não sabe", "por onde começar?"],
+  "ouro": [2],
+  "selo": "VÍDEO DE 29s",
+  "size": 100
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "DOMINGO É DIA DE PLANEJAR", "linhas": ["O próximo passo", "da sua marca", "pode ser simples."], "ouro": [2], "size": 84, "sub": "Três respostas e você já sabe como começar.", "dur": 5.5},
+  {"t": "pergunta", "size_resp": 76, "eyebrow": "PERGUNTA 1 DE 3", "pergunta": "Quanto custa?", "porque": "Sem tabela escondida.", "rotulo": "A PARTIR DE", "resposta": "R$ 600", "sub": "página de vendas  ·  site a partir de R$ 700", "dur": 5.5},
+  {"t": "pergunta", "size_resp": 76, "eyebrow": "PERGUNTA 2 DE 3", "pergunta": "Quanto tempo leva?", "porque": "Nada de meses esperando.", "rotulo": "NO AR EM", "resposta": "7 dias", "sub": "domínio e hospedagem inclusos", "dur": 5.5},
+  {"t": "pergunta", "size_resp": 76, "eyebrow": "PERGUNTA 3 DE 3", "pergunta": "Como eu pago?", "porque": "Do jeito que for melhor para você.", "rotulo": "NA AAS", "resposta": "Pix ou cartão", "sub": "cartão de crédito pela Kiwify", "dur": 5.5},
+  {"t": "cta", "linhas": ["Seu próximo passo", "começa no link da bio."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO NA BIO", "rodape": "Link na bio  ·  WhatsApp (19) 98952-2187", "dur": 5.5}
+ ]
+}
