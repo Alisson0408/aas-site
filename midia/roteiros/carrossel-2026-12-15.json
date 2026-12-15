@@ -1,0 +1,9 @@
+{"slides":[
+ {"t":"texto","eyebrow":"TESTE RÁPIDO · SALVE PARA DEPOIS","linhas":["Sua marca já","precisa de","um site?"],"ouro":[2],"size":100,"sub":"Conte quantos destes 4 sinais você tem. Arraste."},
+ {"t":"check","eyebrow":"SINAL 1 DE 4","sinal":"Você responde às mesmas perguntas todo dia.","desc":"Preço, endereço, como funciona: tudo repetido no direct e no WhatsApp.","dica":"Um site responde antes de você."},
+ {"t":"check","eyebrow":"SINAL 2 DE 4","sinal":"Pesquisam seu nome e não acham nada.","desc":"Antes de chamar, o cliente confere no Google quem você é.","dica":"O site é o seu endereço oficial."},
+ {"t":"check","eyebrow":"SINAL 3 DE 4","sinal":"Seu melhor trabalho sumiu no feed.","desc":"O post de que você mais se orgulha ficou lá embaixo, escondido.","dica":"No site, ele fica na vitrine."},
+ {"t":"check","eyebrow":"SINAL 4 DE 4","sinal":"Tudo o que você tem está num app.","desc":"Se o perfil cair ou o alcance diminuir, sua vitrine vai junto.","dica":"O site é seu, com domínio próprio."},
+ {"t":"portfolio","eyebrow":"MARCOU 2 OU MAIS? É ASSIM QUE FICA","projeto":"mesa-rosa","legenda":"Um projeto em destaque do portfólio AAS"},
+ {"t":"cta","linhas":["A partir de R$ 700,","no ar em 7 dias."],"botao":"PEÇA SEU ORÇAMENTO","rodape":"Domínio e hospedagem inclusos  ·  link na bio"}
+]}
