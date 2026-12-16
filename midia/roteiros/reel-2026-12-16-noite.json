@@ -1,0 +1,20 @@
+{
+ "trilha": 1,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "GARANTIA AAS",
+  "linhas": ["Seu site deu", "problema depois", "de pronto. E agora?"],
+  "ouro": [2],
+  "selo": "VÍDEO DE 33s",
+  "size": 92
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "A RESPOSTA CURTA", "linhas": ["A gente resolve.", "Está na garantia", "de 90 dias."], "ouro": [2], "size": 86, "sub": "Veja o que ela cobre.", "dur": 5.5},
+  {"t": "check", "eyebrow": "COBERTO 1 DE 4", "sinal": "Falha de funcionamento", "desc": "Algo parou de funcionar como deveria.", "dur": 5.0},
+  {"t": "check", "eyebrow": "COBERTO 2 DE 4", "sinal": "Bug no código entregue", "desc": "Um erro no que nós construímos para você.", "dur": 5.0},
+  {"t": "check", "eyebrow": "COBERTO 3 DE 4", "sinal": "Link quebrado", "desc": "Um botão que não leva aonde deveria.", "dur": 5.0},
+  {"t": "check", "eyebrow": "COBERTO 4 DE 4", "sinal": "Fora do combinado", "desc": "Algo diferente do escopo que fechamos.", "dica": "Os 4 estão na garantia.", "dur": 5.5},
+  {"t": "cta", "linhas": ["Site pronto não é", "site abandonado."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO NA BIO", "rodape": "A partir de R$ 700  ·  no ar em 7 dias", "dur": 5.5}
+ ]
+}
