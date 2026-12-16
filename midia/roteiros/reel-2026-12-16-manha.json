@@ -1,0 +1,74 @@
+{
+ "trilha": 0,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "QUARTA, 7H30",
+  "linhas": [
+   "Antes do café",
+   "esfriar, você sabe",
+   "quanto custa seu site."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "VÍDEO DE 35s",
+  "size": 92
+ },
+ "cenas": [
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 1 DE 3",
+   "pergunta": "Quanto custa?",
+   "porque": "O preço vem antes da conversa.",
+   "rotulo": "SITE NA AAS, A PARTIR DE",
+   "resposta": "R$ 700",
+   "size_resp": 96,
+   "sub": "página de vendas a partir de R$ 600",
+   "dur": 6.0
+  },
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 2 DE 3",
+   "pergunta": "Quanto tempo leva?",
+   "porque": "Ninguém quer esperar meses.",
+   "rotulo": "NA AAS",
+   "resposta": "7 dias",
+   "size_resp": 96,
+   "sub": "com 4 rodadas de ajustes antes da entrega",
+   "dur": 6.0
+  },
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 3 DE 3",
+   "pergunta": "Tem custo escondido?",
+   "porque": "Melhor saber antes de fechar.",
+   "rotulo": "NA AAS",
+   "resposta": "Domínio e hospedagem inclusos",
+   "sub": "e garantia de 90 dias depois da entrega",
+   "dur": 6.0
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "PROJETOS EM DESTAQUE",
+   "projetos": [
+    "christian-gois",
+    "mesa-rosa"
+   ],
+   "por": 5.0
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Agora só falta",
+    "a sua mensagem."
+   ],
+   "ouro": [
+    1
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO NA BIO",
+   "rodape": "Pix ou cartão  ·  WhatsApp (19) 98952-2187",
+   "dur": 5.5
+  }
+ ]
+}
