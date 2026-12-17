@@ -1,0 +1,9 @@
+{"slides":[
+ {"t":"texto","eyebrow":"GUIA RÁPIDO · SALVE ANTES DE ORÇAR","linhas":["Site ou","página de","vendas?"],"ouro":[1,2],"size":100,"sub":"3 perguntas decidem por você. Arraste."},
+ {"t":"escolha","eyebrow":"PERGUNTA 1 DE 3","pergunta":"O que o cliente deve fazer?","opcoes":[{"letra":"A","rotulo":"página","texto":"Comprar uma oferta específica."},{"letra":"B","rotulo":"site","texto":"Conhecer a sua marca inteira."}],"dica":"Anote a sua letra e arraste."},
+ {"t":"escolha","eyebrow":"PERGUNTA 2 DE 3","pergunta":"Quanto você quer mostrar?","opcoes":[{"letra":"A","rotulo":"página","texto":"Um produto, curso ou lançamento."},{"letra":"B","rotulo":"site","texto":"Vários serviços e trabalhos."}],"dica":"Anote de novo. Falta uma."},
+ {"t":"escolha","eyebrow":"PERGUNTA 3 DE 3","pergunta":"De onde vem quem te procura?","opcoes":[{"letra":"A","rotulo":"página","texto":"De um anúncio ou campanha."},{"letra":"B","rotulo":"site","texto":"De indicação e de pesquisa."}],"dica":"Conte as letras. O resultado está ao lado."},
+ {"t":"versus","eyebrow":"O SEU RESULTADO","lados":[{"rotulo":"MAIS A: PÁGINA","pre":"a partir de","grande":"R$ 600","itens":["Uma oferta","Foco na venda"],"destaque":false},{"rotulo":"MAIS B: SITE","pre":"a partir de","grande":"R$ 700","itens":["A marca inteira","Vários serviços"],"destaque":true}],"rodape":"Nos dois: no ar em 7 dias."},
+ {"t":"portfolio","eyebrow":"DEU MAIS B? É ASSIM QUE FICA","projeto":"christian-gois","legenda":"Um projeto em destaque do portfólio AAS"},
+ {"t":"cta","linhas":["Deu empate?","A gente decide junto."],"botao":"PEÇA SEU ORÇAMENTO","rodape":"4 rodadas de ajustes  ·  garantia de 90 dias  ·  link na bio"}
+]}
