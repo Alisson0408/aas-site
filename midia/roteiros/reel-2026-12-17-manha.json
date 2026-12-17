@@ -1,0 +1,24 @@
+{
+ "trilha": 1,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "QUINTA, 7H30",
+  "linhas": ["Hoje é quinta.", "Na próxima, seu site", "pode estar no ar."],
+  "ouro": [2],
+  "selo": "VÍDEO DE 37s",
+  "size": 92
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "MÉTODO AAS", "linhas": ["Do primeiro oi", "ao site no ar:", "4 etapas, 7 dias."], "ouro": [2], "sub": "Veja o que acontece em cada uma.", "dur": 5.5},
+  {"t": "passos", "eyebrow": "AS 4 ETAPAS", "itens": [
+    ["Descoberta", "Você conta sobre a sua marca."],
+    ["Criação", "Design feito para o seu negócio."],
+    ["Refinamento", "4 rodadas de ajustes, com você."],
+    ["Publicação", "Domínio e hospedagem inclusos."]
+  ], "dur": 9.5},
+  {"t": "numero", "eyebrow": "E DEPOIS DE PUBLICAR", "grande": "90 dias", "linhas": ["de garantia contra falhas,", "bugs e links quebrados."], "dur": 5.5},
+  {"t": "portfolio", "eyebrow": "PROJETOS EM DESTAQUE", "projetos": ["adao-rosa-monteiro", "denise-resende"], "por": 5.0},
+  {"t": "cta", "linhas": ["A sua etapa 1", "pode começar hoje."], "botao": "PEÇA SEU ORÇAMENTO NA BIO", "rodape": "Site a partir de R$ 700  ·  no ar em 7 dias", "dur": 5.5}
+ ]
+}
