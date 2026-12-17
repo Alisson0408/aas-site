@@ -1,0 +1,19 @@
+{
+ "trilha": 2,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "PROJETOS EM DESTAQUE",
+  "linhas": ["Música, psicanálise", "e hambúrguer.", "O que têm em comum?"],
+  "ouro": [2],
+  "selo": "VÍDEO DE 40s",
+  "size": 88
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "TRÊS NICHOS", "linhas": ["Três negócios", "que não se parecem", "em nada."], "ouro": [2], "sub": "Até você ver o site de cada um.", "dur": 5.2},
+  {"t": "portfolio", "eyebrow": "PROJETOS EM DESTAQUE", "projetos": ["adao-rosa-monteiro", "christian-gois", "brasa-burger"], "por": 5.0},
+  {"t": "lista", "eyebrow": "O QUE ELES TÊM EM COMUM", "itens": ["Um endereço próprio na internet", "Visual feito para o seu público", "Tudo claro em poucos segundos"], "dur": 7.2, "passo": 1.3},
+  {"t": "texto", "eyebrow": "A RESPOSTA", "linhas": ["O nicho muda.", "O cuidado", "não muda."], "ouro": [2], "sub": "Qual é o seu nicho? Comenta aí.", "dur": 5.2},
+  {"t": "cta", "linhas": ["O próximo destaque", "pode ser o seu."], "botao": "PEÇA SEU ORÇAMENTO NA BIO", "rodape": "Site a partir de R$ 700  ·  no ar em 7 dias", "dur": 5.5}
+ ]
+}
