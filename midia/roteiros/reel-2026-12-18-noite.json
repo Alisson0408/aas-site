@@ -1,0 +1,83 @@
+{
+ "trilha": 0,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "ANTES DE FECHAR O SEU SITE",
+  "linhas": [
+   "Pediu orçamento",
+   "de site? Pergunte",
+   "o que vem incluso."
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "VÍDEO DE 36s",
+  "size": 88
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "O QUE QUASE NINGUÉM PERGUNTA",
+   "linhas": [
+    "O preço é só",
+    "metade da",
+    "resposta."
+   ],
+   "ouro": [
+    2
+   ],
+   "sub": "A outra metade é o que vem junto.",
+   "dur": 5.2
+  },
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 1 DE 3",
+   "pergunta": "Domínio e hospedagem estão no preço?",
+   "porque": "Sem eles, o site não tem endereço nem fica no ar.",
+   "rotulo": "NA AAS",
+   "resposta": "Inclusos",
+   "dur": 6.0
+  },
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 2 DE 3",
+   "pergunta": "Quantas alterações eu posso pedir?",
+   "porque": "É assim que o site fica com a sua cara.",
+   "rotulo": "NA AAS",
+   "resposta": "4 rodadas",
+   "sub": "antes da entrega",
+   "dur": 6.0
+  },
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 3 DE 3",
+   "pergunta": "E se der problema depois de pronto?",
+   "porque": "Bug, link quebrado ou falha de funcionamento.",
+   "rotulo": "NA AAS",
+   "resposta": "90 dias",
+   "sub": "de garantia",
+   "dur": 6.0
+  },
+  {
+   "t": "numero",
+   "eyebrow": "SITE INSTITUCIONAL A PARTIR DE",
+   "grande": "R$ 700",
+   "linhas": [
+    "com tudo isso incluso",
+    "e no ar em 7 dias."
+   ],
+   "dur": 5.2
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Pergunte tudo.",
+    "A gente responde."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO NA BIO",
+   "rodape": "Pix ou cartão  ·  no ar em 7 dias",
+   "dur": 5.5
+  }
+ ]
+}
