@@ -1,0 +1,22 @@
+{
+ "trilha": 0,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "SEXTA DE MANHÃ",
+  "linhas": ["Alguém vai pesquisar", "o seu nome hoje.", "E vai achar o quê?"],
+  "ouro": [2],
+  "selo": "VÍDEO DE 36s",
+  "size": 88
+ },
+ "cenas": [
+  {"t": "texto", "eyebrow": "ERRO COMUM", "linhas": ["Ter só Instagram", "parece suficiente.", "Até te procurarem."], "ouro": [2], "sub": "Perfil é emprestado. Site é seu.", "dur": 5.4},
+  {"t": "versus", "eyebrow": "SÓ INSTAGRAM X COM SITE", "lados": [
+    {"rotulo": "Só Instagram", "pre": "você tem", "grande": "Perfil", "itens": ["Depende do algoritmo", "Bio só com WhatsApp", "Informação espalhada"], "destaque": false},
+    {"rotulo": "Com site AAS", "pre": "a partir de", "grande": "R$ 700", "itens": ["Endereço próprio", "Domínio e hospedagem inclusos", "Tudo claro numa página"], "destaque": true}
+  ], "dur": 7.4},
+  {"t": "portfolio", "eyebrow": "PROJETOS EM DESTAQUE", "projetos": ["denise-resende", "mesa-rosa"], "por": 5.0},
+  {"t": "texto", "eyebrow": "PARA COMEÇAR O DIA", "linhas": ["O Instagram chama", "a atenção.", "O site responde."], "ouro": [2], "sub": "Pedido hoje, site no ar em 7 dias.", "dur": 5.4},
+  {"t": "cta", "linhas": ["Que a próxima busca", "encontre você."], "botao": "PEÇA SEU ORÇAMENTO NA BIO", "rodape": "Site a partir de R$ 700  ·  no ar em 7 dias", "dur": 5.5}
+ ]
+}
