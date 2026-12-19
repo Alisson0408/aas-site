@@ -23,6 +23,8 @@ TEMA (opcional): {"tema":{"acc":[r,g,b],"acc2":[...],"texto":[...],"muted":[...]
 RODAPÉ (opcional): {"rodape":"Saiba mais: clique no link da bio"} — selo fixo em todas as cenas (menos capa e cta).
 CAPA (obrigatória, vira o 1º quadro do Reel e a miniatura no feed):
   {"capa":{"eyebrow":"...","linhas":["...","..."],"ouro":[1],"selo":"VÍDEO DE 20s"}}  — sem "capa", usa a 1ª cena já montada.
+  {"capa":{"estilo":"impacto","etiqueta":"ERRO Nº 1","linhas":["SÓ","INSTAGRAM","NÃO","BASTA"],"marca":[1],"projeto":"brasa-burger","seta":true}}
+    — capa de impacto (PADRÃO desde 19/12): letras gigantes, faixa amarela, site real no celular; ver desenhar_capa_impacto.
   "capa_dur": 0.5  (opcional, padrão 1.0 s) — tempo da capa parada no início; a capa continua sendo o 1º quadro.
 Roteiro de carrossel: {"slides": [ ...mesmos tipos, sem dur; "portfolio" usa 1 projeto: "projeto":"..." ]}
 """
@@ -359,9 +361,76 @@ def cena_pergunta(T, c, s, dur, fo, cy):
 CENAS = {'texto': cena_texto, 'lista': cena_lista, 'numero': cena_numero, 'passos': cena_passos, 'cta': cena_cta, 'mito': cena_mito, 'versus': cena_versus, 'check': cena_check, 'escolha': cena_escolha, 'pergunta': cena_pergunta}
 
 
+# ---------------- CAPA IMPACTO (feita para parar a rolagem no feed) ----------------
+AMARELO = (255, 204, 41); BRANCO = (255, 255, 255); VERMELHO = (235, 64, 52)
+def _seta(d, x0, y0, x1, y1, cor, w=16):
+    d.line((x0, y0, x1, y1), fill=cor, width=w)
+    ang = math.atan2(y1 - y0, x1 - x0); s = w * 3.2
+    pts = [(x1 + math.cos(ang) * s * .6, y1 + math.sin(ang) * s * .6),
+           (x1 + math.cos(ang + 2.5) * s, y1 + math.sin(ang + 2.5) * s),
+           (x1 + math.cos(ang - 2.5) * s, y1 + math.sin(ang - 2.5) * s)]
+    d.polygon(pts, fill=cor)
+
+def desenhar_capa_impacto(c, W=1080, H=1920):
+    """capa {"estilo":"impacto","linhas":["SEU SITE","ESPANTA","CLIENTE?"],"marca":[1],
+    "etiqueta":"ERRO Nº 1","projeto":"brasa-burger","seta":true,"risco":false}
+    linhas: 2–4 linhas CURTAS (1–2 palavras), letras grossas gigantes; marca = linhas em faixa amarela.
+    projeto: celular com site real (chave de PROJETOS) na parte de baixo; risco: X vermelho sobre o celular
+    (para 'antes'/erro). Tudo dentro do recorte 3:4 do feed (y 240–1680)."""
+    img = Image.new('RGB', (W, H), (14, 14, 16))
+    g = Image.new('L', (W, H), 0); dg = ImageDraw.Draw(g)
+    dg.ellipse((-W * .2, H * .45, W * 1.2, H * 1.1), fill=110); g = g.filter(ImageFilter.GaussianBlur(160))
+    img = Image.composite(Image.new('RGB', (W, H), (70, 52, 18)), img, g).convert('RGBA')
+    top, bot = 240, 1680
+    proj = c.get('projeto')
+    linhas = [s.upper() for s in c['linhas']]; marca = set(c.get('marca', []))
+    tmpd = ImageDraw.Draw(Image.new('RGB', (1, 1)))
+    sz = min(c.get('size', 170), int(660 / (len(linhas) * 1.08)))
+    while sz > 90 and max(tmpd.textlength(s, font=font(BOLD, sz)) for s in linhas) > W - 150: sz -= 6
+    y_txt = top + (150 if c.get('etiqueta') else 70)
+    y_fim = y_txt + len(linhas) * sz * 1.08 + (80 if c.get('sub') else 0)
+    if proj:
+        ph = celular(proj, 600, 1070).rotate(-7, resample=Image.BICUBIC, expand=True)
+        px, py = int(W - ph.size[0] + 40), int(max(bot - ph.size[1] * .62, y_fim + 10))
+        img.alpha_composite(ph, (px, py))
+        if c.get('risco'):
+            L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+            cx, cy = W - 300, bot - 260
+            d.line((cx - 170, cy - 170, cx + 170, cy + 170), fill=VERMELHO + (255,), width=34)
+            d.line((cx + 170, cy - 170, cx - 170, cy + 170), fill=VERMELHO + (255,), width=34)
+            img.alpha_composite(L)
+    L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    f = font(BOLD, sz); lh = sz * 1.08; x0 = 70
+    y = y_txt
+    for i, s in enumerate(linhas):
+        w = d.textlength(s, font=f)
+        if i in marca:
+            d.rectangle((x0 - 22, y + sz * .10, x0 + w + 22, y + sz * 1.06), fill=AMARELO + (255,))
+            d.text((x0, y - sz * .02), s, font=f, fill=(12, 12, 12, 255))
+        else:
+            d.text((x0 + 5, y + 5), s, font=f, fill=(0, 0, 0, 160))
+            d.text((x0, y - sz * .02), s, font=f, fill=BRANCO + (255,))
+        y += lh
+    if c.get('sub'):
+        d.text((x0, y + 20), c['sub'], font=font(SEMI, 46), fill=BRANCO + (230,))
+    if c.get('seta') and proj:
+        _seta(d, x0 + 30, min(y + 90, bot - 260), px + 95, min(py + 330, bot - 150), AMARELO + (255,), 18)
+    d.text((x0, bot - 90), 'AAS.', font=font(BOLD, 46), fill=AMARELO + (255,))
+    img.alpha_composite(L)
+    if c.get('etiqueta'):
+        fe = font(BOLD, 44); tmp = ImageDraw.Draw(Image.new('RGB', (1, 1)))
+        tw = tmp.textlength(c['etiqueta'].upper(), font=fe)
+        E = Image.new('RGBA', (int(tw + 70), 90), (0, 0, 0, 0)); de = ImageDraw.Draw(E)
+        de.rounded_rectangle((0, 0, E.size[0] - 1, 89), 16, fill=VERMELHO + (255,))
+        de.text((35, 16), c['etiqueta'].upper(), font=fe, fill=BRANCO + (255,))
+        E = E.rotate(4, resample=Image.BICUBIC, expand=True)
+        img.alpha_composite(E, (x0 - 10, top + 20))
+    return img.convert('RGB')
+
 # ---------------- CAPA (1º quadro do Reel = miniatura no feed; nunca preto) ----------------
 def desenhar_capa(rot, W=1080, H=1920):
     c = rot.get('capa')
+    if c and c.get('estilo') == 'impacto': return desenhar_capa_impacto(c, W, H)
     T = Tela(fundo(W, H, 0))
     L, d = T.layer()
     # moldura dourada dentro da área que aparece no feed (recorte 3:4 central)

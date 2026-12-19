@@ -23,6 +23,20 @@ O Alisson pediu DOIS Reels por dia.
   que é o que o Instagram usa como miniatura no feed. Também salva `<nome>-capa.jpg` para conferência.
 - O gancho da capa precisa funcionar sozinho no feed: pergunta, dor ou número real, em 2–3 linhas curtas.
 - Antes de publicar, abra o `-capa.jpg` e o 1º quadro do MP4: se estiver escuro/vazio, NÃO publique; corrija.
+
+## CAPA DE IMPACTO (regra do dono desde 19/12: "as capas são bonitas, mas não chamam atenção")
+- Todo Reel usa `"estilo": "impacto"` na capa. A capa elegante antiga (moldura dourada, serifa) NÃO é mais usada no 1º quadro;
+  o visual premium continua nas cenas de dentro do vídeo.
+- Formato: `{"estilo":"impacto","etiqueta":"ERRO Nº 1","linhas":["SÓ","INSTAGRAM","NÃO","BASTA"],"marca":[1],
+  "projeto":"brasa-burger","seta":true}` (opcionais: `"sub"`, `"risco":true` para X vermelho sobre o celular).
+- Texto: 2 a 4 linhas de 1 ou 2 palavras, no máximo ~8 palavras no total. Letras grossas gigantes.
+  Uma palavra-chave na faixa amarela (`marca`): a dor, o número ou a palavra que provoca.
+- Ganchos que param a rolagem: provocação ("Só Instagram não basta"), número concreto ("Site em 7 dias por R$ 700?"),
+  pergunta direta ao cliente, alerta ("Pare de mandar só o WhatsApp"), contraste (site real x nada).
+  Proibido gancho morno, genérico ou longo. Teste: lido em 1 segundo numa miniatura pequena, dá vontade de abrir?
+- Sempre um site real do portfólio no celular (`projeto`), variando o projeto a cada Reel.
+- `etiqueta` vermelha (série ou alerta, ex.: "ERRO Nº 2", "MITO", "ANTES DE FECHAR") quando couber.
+- Confira o recorte 3:4 do feed (y 240–1680 do `-capa.jpg`): nada cortado, texto sem encostar no celular.
 - Carrossel: o slide 1 é a capa (gancho grande + "arraste"). Nunca slide 1 vazio ou só com logo.
 
 ## Fatos da oferta (use só estes; não invente números, clientes ou depoimentos)
@@ -110,7 +124,7 @@ Ao criar, o post de hoje precisa superar o anterior em pelo menos um ponto concr
 (gancho mais forte, ritmo melhor, ideia mais clara, prova mais visual, CTA mais direto)
 sem repetir estrutura nem frases. Varie as combinações de cena e a ordem.
 Checklist obrigatório antes de publicar (refaça se algum item falhar):
-1. O gancho prende em menos de 2 segundos e fala de uma dor ou desejo real do cliente.
+1. A capa de impacto para a rolagem (texto gigante, palavra em amarelo, site real) e o gancho fala de uma dor ou desejo real do cliente.
 2. Uma única ideia central, fácil de entender sem som.
 3. Nenhum texto cortado, sobreposto, pequeno demais ou com erro de português.
 4. Visual premium consistente (preto, dourado, serifas), nada genérico.
