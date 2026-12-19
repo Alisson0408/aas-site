@@ -1,0 +1,62 @@
+{
+ "trilha": 0,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "estilo": "impacto",
+  "etiqueta": "TESTE RÁPIDO",
+  "linhas": [
+   "3 SINAIS",
+   "QUE VOCÊ",
+   "JÁ PRECISA",
+   "DE SITE"
+  ],
+  "marca": [
+   0
+  ],
+  "projeto": "jazz-quilombola",
+  "seta": true
+ },
+ "cenas": [
+  {
+   "t": "check",
+   "eyebrow": "SINAL 1 DE 3",
+   "sinal": "Você manda foto por foto para mostrar o seu trabalho.",
+   "desc": "Um link mostraria tudo, bonito e organizado.",
+   "dur": 5.2
+  },
+  {
+   "t": "check",
+   "eyebrow": "SINAL 2 DE 3",
+   "sinal": "Você explica o que faz em toda conversa nova.",
+   "desc": "No site, a pessoa entende sozinha antes de te chamar.",
+   "dur": 5.2
+  },
+  {
+   "t": "check",
+   "eyebrow": "SINAL 3 DE 3",
+   "sinal": "Quem busca seu nome no Google não te encontra.",
+   "desc": "E acha outra pessoa no seu lugar.",
+   "dica": "Marcou um? Já é hora.",
+   "dur": 5.6
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "UM SITE QUE RESOLVE OS 3",
+   "projetos": [
+    "jazz-quilombola"
+   ],
+   "por": 5.0
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Marcou algum sinal?",
+    "Seu site sai em 7 dias."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO NA BIO",
+   "rodape": "A partir de R$ 700  ·  domínio e hospedagem inclusos",
+   "dur": 5.5
+  }
+ ]
+}
