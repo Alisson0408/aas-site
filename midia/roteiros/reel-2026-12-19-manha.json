@@ -1,0 +1,87 @@
+{
+ "trilha": 2,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "eyebrow": "SÁBADO DE PLANEJAR 2027",
+  "linhas": [
+   "Seu site ainda está",
+   "na lista do",
+   "\"um dia eu faço\"?"
+  ],
+  "ouro": [
+   2
+  ],
+  "selo": "VÍDEO DE 37s",
+  "size": 88
+ },
+ "cenas": [
+  {
+   "t": "texto",
+   "eyebrow": "A LISTA QUE TODO NEGÓCIO TEM",
+   "linhas": [
+    "Todo fim de ano,",
+    "a mesma lista.",
+    "E o site fica",
+    "para depois."
+   ],
+   "ouro": [
+    3
+   ],
+   "sub": "Que tal tirar ele de lá?",
+   "dur": 5.5
+  },
+  {
+   "t": "mito",
+   "eyebrow": "O QUE FAZ ADIAR",
+   "rotulo": "MITO",
+   "mito": "\"Site é para quando o negócio crescer.\"",
+   "size_mito": 76,
+   "size_verdade": 44,
+   "verdade": [
+    "Site não é prêmio de chegada.",
+    "É o endereço de quem",
+    "quer ser encontrado."
+   ],
+   "dur": 6.0
+  },
+  {
+   "t": "passos",
+   "eyebrow": "O PRÓXIMO PASSO CABE NUMA SEMANA",
+   "itens": [
+    [
+     "Hoje",
+     "Mande uma mensagem pela bio."
+    ],
+    [
+     "Na conversa",
+     "Conte da sua marca e envie fotos."
+    ],
+    [
+     "Em 7 dias",
+     "Site no ar, domínio e hospedagem inclusos."
+    ]
+   ],
+   "dur": 7.5
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "PROJETOS EM DESTAQUE",
+   "projetos": [
+    "brasa-burger",
+    "christian-gois"
+   ],
+   "por": 5.0
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Que 2027 comece",
+    "com o seu endereço."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO NA BIO",
+   "rodape": "A partir de R$ 700  ·  no ar em 7 dias",
+   "dur": 5.5
+  }
+ ]
+}
