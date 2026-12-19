@@ -1,0 +1,9 @@
+{"slides": [
+ {"t": "texto", "eyebrow": "GUIA POR NICHO · GASTRONOMIA · SALVE", "linhas": ["O cliente pediu", "o cardápio.", "E você mandou", "um PDF?"], "ouro": [2, 3], "size": 96, "sub": "4 perguntas antes de todo pedido. Arraste."}, 
+ {"t": "pergunta", "eyebrow": "PERGUNTA 1 DE 4", "pergunta": "O que tem no cardápio?", "porque": "Um PDF no WhatsApp some na conversa.", "rotulo": "NO SEU SITE", "resposta": "Cardápio aberto", "sub": "Com fotos, direto no celular. Arraste."}, 
+ {"t": "pergunta", "eyebrow": "PERGUNTA 2 DE 4", "pergunta": "Como eu faço o pedido?", "porque": "Quem precisa perguntar, desiste.", "rotulo": "NO SEU SITE", "resposta": "Um botão só", "sub": "WhatsApp, encomenda ou delivery. Falta pouco."}, 
+ {"t": "pergunta", "eyebrow": "PERGUNTA 3 DE 4", "pergunta": "Onde fica? Abre hoje?", "porque": "Quem está com fome não espera resposta.", "rotulo": "NO SEU SITE", "resposta": "Tudo à vista", "sub": "Endereço, mapa e horário. Arraste."}, 
+ {"t": "pergunta", "eyebrow": "PERGUNTA 4 DE 4", "pergunta": "É bom mesmo?", "porque": "O cliente come com os olhos primeiro.", "rotulo": "NO SEU SITE", "resposta": "Fotos que dão fome", "sub": "Seus pratos na vitrine, não no fim do feed."}, 
+ {"t": "portfolio", "eyebrow": "GASTRONOMIA · É ASSIM QUE FICA", "projeto": "brasa-burger", "legenda": "Um projeto em destaque do portfólio AAS"}, 
+ {"t": "cta", "linhas": ["Seu cardápio merece", "mais que um PDF."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO", "rodape": "A partir de R$ 700  ·  no ar em 7 dias  ·  link na bio"}
+]}
