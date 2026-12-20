@@ -419,7 +419,7 @@ const fb=document.getElementById('f-btn'),g=i=>document.getElementById(i).value.
 const upd=()=>{let t='Olá! Vim pelo site da AAS e quero um orçamento.';if(g('f-nome'))t+='\nNome: '+g('f-nome');if(g('f-neg'))t+='\nNegócio: '+g('f-neg');if(g('f-cid'))t+='\nCidade: '+g('f-cid');t+='\nFormato: '+g('f-tipo');fb.href=wa(t)};
 document.getElementById('fm').addEventListener('input',upd);document.getElementById('fm').addEventListener('change',upd);upd();
 
-const sites=[['Jazz de Quilombolas','https://jazzdequilombolas.art.br/','jazz'],['Denise Resende','https://deniseresende.com.br/','denise'],['Mesa Rosa Quitandas','https://mesarosaquitandasartesanais.netlify.app/','mesarosa'],['Pudim da Cema','https://aastecnologiaeditorial.com.br/pudim/','pudim'],['Adão Rosa Monteiro','https://adaorosamonteiro.art.br/','adao'],['Christian Gois Psicanalista','https://christian-gois-psicanalista.netlify.app/','christian']];
+const sites=[['Jazz de Quilombolas','https://jazzdequilombolas.art.br/','jazz'],['Denise Resende','https://oficialsacerdotisa.com.br/','denise'],['Mesa Rosa Quitandas','https://mesarosaquitandasartesanais.netlify.app/','mesarosa'],['Pudim da Cema','https://aastecnologiaeditorial.com.br/pudim/','pudim'],['Adão Rosa Monteiro','https://adaorosamonteiro.art.br/','adao'],['Christian Gois Psicanalista','https://christian-gois-psicanalista.netlify.app/','christian']];
 const ls=document.getElementById('lapScr'),ps=document.getElementById('phScr');
 ls.innerHTML=sites.map((s,i)=>'<img src="assets/sites/'+s[2]+'-desktop.webp" alt="Site '+s[0]+' aberto no notebook"'+(i?' loading="lazy"':'')+'>').join('');
 ps.innerHTML=sites.map((s,i)=>'<img src="assets/sites/'+s[2]+'-mobile.webp" alt="Site '+s[0]+' aberto no celular"'+(i?' loading="lazy"':'')+'>').join('');
