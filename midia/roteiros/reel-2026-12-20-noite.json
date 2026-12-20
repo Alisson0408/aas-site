@@ -1,0 +1,81 @@
+{
+ "trilha": 2,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "estilo": "impacto",
+  "etiqueta": "SEM LETRA MIÚDA",
+  "linhas": [
+   "SITE POR",
+   "R$ 700?",
+   "CADÊ O",
+   "PEGA?"
+  ],
+  "marca": [
+   1
+  ],
+  "projeto": "brasa-burger",
+  "seta": true
+ },
+ "cenas": [
+  {
+   "t": "mito",
+   "eyebrow": "DESCONFIANÇA 1 DE 3",
+   "rotulo": "NA AAS",
+   "mito": "\"Deve ter taxa escondida.\"",
+   "size_mito": 76,
+   "size_verdade": 50,
+   "verdade": [
+    "Domínio e hospedagem",
+    "já estão no preço."
+   ],
+   "dur": 5.8
+  },
+  {
+   "t": "mito",
+   "eyebrow": "DESCONFIANÇA 2 DE 3",
+   "rotulo": "NA AAS",
+   "mito": "\"Barato assim, demora.\"",
+   "size_mito": 76,
+   "size_verdade": 46,
+   "destaque": "7 dias",
+   "verdade": [
+    "entre a conversa",
+    "e o site no ar."
+   ],
+   "dur": 5.8
+  },
+  {
+   "t": "mito",
+   "eyebrow": "DESCONFIANÇA 3 DE 3",
+   "rotulo": "NA AAS",
+   "mito": "\"E se der problema depois?\"",
+   "size_mito": 68,
+   "size_verdade": 44,
+   "destaque": "90 dias",
+   "verdade": [
+    "de garantia contra falhas,",
+    "bugs e links quebrados."
+   ],
+   "dur": 6.0
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "PROJETO EM DESTAQUE",
+   "projetos": [
+    "brasa-burger"
+   ],
+   "por": 5.0
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Sem letra miúda.",
+    "Só o preço real."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO NA BIO",
+   "rodape": "Site a partir de R$ 700  ·  Pix ou cartão",
+   "dur": 5.5
+  }
+ ]
+}
