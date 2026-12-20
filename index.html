@@ -324,12 +324,15 @@ input,select{font:16px var(--sans);color:var(--cream);background:#0f0e0b;border:
 .addr div{display:flex;gap:14px;color:#d9d1c4;font-size:16px}
 .addr svg{flex:none;width:22px;height:22px;color:var(--gold);margin-top:2px}
 .addr strong{display:block;color:var(--cream)}
-.map{display:block;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--panel);text-decoration:none;color:#d9d1c4;transition:.4s}
-.map:hover{border-color:#c9a66b77;transform:translateY(-3px)}
-.mapimg{position:relative;display:block;aspect-ratio:872/860;max-height:380px;overflow:hidden;background:#1b2e4b}
-.mapimg img{display:block;width:100%;height:100%;object-fit:cover}
-.mapimg small{position:absolute;right:8px;bottom:6px;font-size:11px;color:#333;background:#ffffffcc;padding:2px 6px;border-radius:4px}
+.addr .map{display:block;border-radius:22px;overflow:hidden;border:1px solid #c9a66b55;background:var(--panel);box-shadow:0 30px 80px #0008}
+.addr .mapbox{display:block;position:relative;height:320px;background:#e9e5dc}
+.mapbox img,.mapbox iframe{display:block;width:100%;height:100%;border:0;object-fit:cover}
+.mapinfo{display:flex;gap:14px;padding:20px 22px;font-size:15px;color:#d9d1c4}
+.mapinfo strong{display:block;color:var(--cream);font-size:17px;margin-bottom:2px}
+.addr .pinico{flex:none;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#1a1408;display:grid;place-items:center}
+.addr .pinico svg{width:22px;height:22px;color:#1a1408;margin:0}
 .mapinfo .ref{display:block;color:var(--muted);font-size:14px;margin-top:10px}
+@media(max-width:620px){.addr .mapbox{height:260px}}
 .mapbtns{display:flex;flex-wrap:wrap;gap:10px}
 .mapbtns .btn{padding:14px 22px;font-size:15px;flex:1 1 180px}
 .mapinfo{display:block;padding:18px 22px;font-size:15px}
@@ -339,9 +342,10 @@ input,select{font:16px var(--sans);color:var(--cream);background:#0f0e0b;border:
 <div class="rv"><span class="eb">Vamos começar</span><h2>Conte sobre o seu negócio e receba o <em>orçamento</em>.</h2>
 <div class="addr">
 <div><svg><use href="#wa"/></svg><span><strong>WhatsApp</strong>(11) 92902-3107</span></div>
-<a class="map" href="https://www.google.com/maps/search/?api=1&query=Rua%20Paim%2C%20223%2C%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001306-010" target="_blank" rel="noopener noreferrer" aria-label="Abrir o endereço no Google Maps">
-<span class="mapimg"><img src="assets/mapa-gmaps.webp" alt="Mapa da Bela Vista com o alfinete na Rua Paim, 223, perto da Rua da Consolação, da República e do MASP" loading="lazy"><small>Mapa: Google Maps</small></span>
-<span class="mapinfo"><strong>Endereço</strong>Rua Paim, 223, Apartamento 1211<br>Bela Vista, São Paulo/SP, CEP 01306-010<span class="ref">Na Bela Vista, perto da Avenida Nove de Julho, da Rua da Consolação e do MASP.</span></span></a>
+<div class="map">
+<div class="mapbox" id="mapbox" data-embed="https://www.google.com/maps?q=Rua%20Paim%2C%20223%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001306-010&z=16&hl=pt-BR&output=embed" data-link="https://www.google.com/maps/search/?api=1&query=Rua%20Paim%2C%20223%2C%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001306-010"><img src="assets/mapa-previa.webp" alt="Mapa da Bela Vista com o endereço da AAS na Rua Paim, 223" loading="lazy"></div>
+<div class="mapinfo"><span class="pinico"><svg><use href="#pin"/></svg></span><span><strong>AAS Tecnologia Editorial</strong>Rua Paim, 223, Apartamento 1211<br>Bela Vista, São Paulo/SP, CEP 01306-010<span class="ref">A poucos passos da Avenida Nove de Julho, perto da Rua da Consolação e do MASP.</span></span></div>
+</div>
 <div class="mapbtns"><a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=Rua%20Paim%2C%20223%2C%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001306-010" target="_blank" rel="noopener noreferrer">Como chegar</a><a class="btn btn-ghost" id="gmap" href="https://www.google.com/maps/search/?api=1&query=Rua%20Paim%2C%20223%2C%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001306-010" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a></div>
 <div><svg><use href="#ck"/></svg><span><strong>Instagram</strong>@aastecnologia</span></div>
 </div></div>
@@ -425,6 +429,7 @@ ls.innerHTML=sites.map((s,i)=>'<img src="assets/sites/'+s[2]+'-desktop.webp" alt
 ps.innerHTML=sites.map((s,i)=>'<img src="assets/sites/'+s[2]+'-mobile.webp" alt="Site '+s[0]+' aberto no celular"'+(i?' loading="lazy"':'')+'>').join('');
 let si=0;const show=i=>{[ls,ps].forEach(c=>[...c.children].forEach((im,j)=>im.classList.toggle('on',j===i)));document.getElementById('liveN').textContent=sites[i][0];['lapA','phA','liveA'].forEach(id=>document.getElementById(id).href=sites[i][1])};
 show(0);setInterval(()=>{si=(si+1)%sites.length;show(si)},3000);
+const mb=document.getElementById('mapbox');if(/aastecnologiaeditorial\.com\.br$/.test(location.hostname)){const f=document.createElement('iframe');f.src=mb.dataset.embed;f.title='Mapa do Google com o endereço da AAS na Rua Paim, 223';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;mb.innerHTML='';mb.appendChild(f)}else{mb.addEventListener('click',()=>{},{once:true});mb.innerHTML='<a href="'+mb.dataset.link+'" target="_blank" rel="noopener noreferrer" style="display:block;height:100%">'+mb.innerHTML+'</a>'}
 const hd=document.getElementById('hd');const onS=()=>hd.classList.toggle('scrolled',scrollY>30);addEventListener('scroll',onS,{passive:true});onS();
 document.getElementById('ano').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
