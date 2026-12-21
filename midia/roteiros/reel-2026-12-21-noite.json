@@ -1,0 +1,21 @@
+{
+ "trilha": 0,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "estilo": "impacto",
+  "etiqueta": "SEM LETRA MIÚDA",
+  "linhas": ["DEU", "PROBLEMA?", "90 DIAS", "DE GARANTIA"],
+  "marca": [2],
+  "projeto": "mesa-rosa",
+  "seta": true
+ },
+ "cenas": [
+  {"t": "check", "eyebrow": "COBERTO 1 DE 4", "sinal": "Um botão parou de funcionar", "desc": "Falha de funcionamento. Está na garantia.", "size": 74, "dur": 5.2},
+  {"t": "check", "eyebrow": "COBERTO 2 DE 4", "sinal": "Apareceu um erro na página", "desc": "Bug no código entregue. Está na garantia.", "size": 74, "dur": 5.2},
+  {"t": "check", "eyebrow": "COBERTO 3 DE 4", "sinal": "O link não leva a lugar nenhum", "desc": "Link quebrado. Está na garantia.", "size": 74, "dur": 5.2},
+  {"t": "check", "eyebrow": "COBERTO 4 DE 4", "sinal": "Ficou diferente do combinado", "desc": "Desvio do escopo. Está na garantia.", "dica": "Os 4 cobertos por 90 dias.", "size": 74, "dur": 5.8},
+  {"t": "portfolio", "eyebrow": "PROJETO EM DESTAQUE", "projetos": ["mesa-rosa"], "por": 5.0},
+  {"t": "cta", "linhas": ["Deu problema?", "A gente resolve."], "ouro": [1], "botao": "PEÇA SEU ORÇAMENTO NA BIO", "rodape": "Site a partir de R$ 700  ·  90 dias de garantia", "dur": 5.5}
+ ]
+}
