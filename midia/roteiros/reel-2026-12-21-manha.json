@@ -1,0 +1,71 @@
+{
+ "trilha": 1,
+ "capa_dur": 1.5,
+ "rodape": "Saiba mais: clique no link da bio",
+ "capa": {
+  "estilo": "impacto",
+  "etiqueta": "PARA MÚSICOS",
+  "linhas": [
+   "3 COISAS",
+   "QUE O",
+   "CONTRATANTE",
+   "PROCURA"
+  ],
+  "marca": [
+   0
+  ],
+  "projeto": "adao-rosa-monteiro",
+  "seta": true
+ },
+ "cenas": [
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 1 DE 3",
+   "pergunta": "Como é o seu som?",
+   "porque": "Ninguém contrata show sem ouvir antes.",
+   "rotulo": "NO SEU SITE",
+   "resposta": "Vídeos em um lugar só",
+   "sub": "Sem caçar trecho no fim do feed.",
+   "dur": 6.0
+  },
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 2 DE 3",
+   "pergunta": "Combina com o meu evento?",
+   "porque": "Casamento, bar, festa de empresa...",
+   "rotulo": "NO SEU SITE",
+   "resposta": "Repertório e formatos",
+   "sub": "A pessoa entende antes de te chamar.",
+   "dur": 6.0,
+   "size": 72
+  },
+  {
+   "t": "pergunta",
+   "eyebrow": "PERGUNTA 3 DE 3",
+   "pergunta": "Como eu te contrato?",
+   "porque": "Quem precisa procurar o contato, desiste.",
+   "rotulo": "NO SEU SITE",
+   "resposta": "Um botão só",
+   "sub": "Direto para o seu WhatsApp.",
+   "dur": 6.0
+  },
+  {
+   "t": "portfolio",
+   "eyebrow": "MÚSICA · PROJETO EM DESTAQUE",
+   "projetos": [
+    "adao-rosa-monteiro"
+   ],
+   "por": 5.0
+  },
+  {
+   "t": "cta",
+   "linhas": [
+    "Seu próximo show",
+    "começa no seu link."
+   ],
+   "botao": "PEÇA SEU ORÇAMENTO NA BIO",
+   "rodape": "Site a partir de R$ 700  ·  no ar em 7 dias",
+   "dur": 5.5
+  }
+ ]
+}
