@@ -1325,5 +1325,15 @@
     "link": null,
     "status": "NÃO PUBLICADO — às 7h10 BRT de 22/12 o vidIQ (vidiq_social_account_list) mostrou a conta 29530053906681574 com connectionActive=false e canPublish=false (reconnect: vidiq_social_account_connect). A conexão segue expirada desde 21/12 à noite. Pelo manual, não contornei e não gerei novo Reel para não acumular mídia sem publicar: o rascunho de 21/12 noite (postId 064a3f11-1ad2-41bf-8486-0cc0eaae8d85) continua pronto. O Alisson precisa reconectar o Instagram no vidIQ.",
     "aprendizado": "Checar a conexão (vidiq_social_account_list → canPublish) antes de gerar mídia evita trabalho perdido. Quando reconectar: publicar primeiro o rascunho de 21/12 noite (garantia) e retomar a manhã com tema diferente de garantia, nicho músicos e preço (ex.: método em 4 etapas ou mito 'demora meses')."
+  },
+  {
+    "data": "2026-12-22",
+    "formato": "carrossel",
+    "turno": "10h",
+    "pilar": null,
+    "gancho": null,
+    "link": null,
+    "status": "NÃO PUBLICADO — às 10h10 BRT de 22/12 o vidIQ (vidiq_social_account_list) mostrou a conta 29530053906681574 com connectionActive=false e canPublish=false (reconnect: vidiq_social_account_connect). Conexão expirada desde 21/12 à noite. Pelo manual, não contornei e não gerei o carrossel para não acumular mídia sem publicar. O Alisson precisa reconectar o Instagram no vidIQ.",
+    "aprendizado": "Terceiro turno seguido perdido pela conexão expirada. Quando reconectar: publicar primeiro o rascunho de 21/12 noite (garantia, postId 064a3f11-1ad2-41bf-8486-0cc0eaae8d85); o próximo carrossel deve usar tema fora de garantia, preço e nicho músicos (ex.: método AAS em 4 etapas ou mito 'site demora meses'), formato para salvar (passo a passo)."
   }
 ]
