@@ -291,7 +291,7 @@ function renderTrial(){
   var sod=function(t){var x=new Date(t);x.setHours(0,0,0,0);return x.getTime();};
   var left=Math.round((sod(EXP)-sod(Date.now()))/DAY);
   if(Date.now()>EXP){document.querySelector('main').hidden=true;document.querySelector('.summary').hidden=true;$('expired').hidden=false;
-    $('expWa').href='https://wa.me/5519989522187?text='+encodeURIComponent('Olá! Testei o AAS Music e quero assinar o plano do professor.');return false;}
+    $('expWa').href='https://wa.me/5534988586329?text='+encodeURIComponent('Olá! Testei o AAS Music e quero assinar o plano do professor.');return false;}
   $('trialTxt').textContent=(left<=0?'último dia':left===1?'falta 1 dia':'faltam '+left+' dias')+' (até 23/11, 23h59)';return true;
 }
 function renderAll(){renderStudents();renderGrid();renderSettings();renderSummary();renderBoard();}

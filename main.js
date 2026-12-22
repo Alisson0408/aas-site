@@ -35,7 +35,7 @@ quoteForm.addEventListener('submit',e=>{
  if(!quoteForm.reportValidity())return;
  const message=buildQuoteMessage();
  if(!message)return;
- const url='https://wa.me/5519989522187?text='+encodeURIComponent(message);
+ const url='https://wa.me/5534988586329?text='+encodeURIComponent(message);
  // Abre o WhatsApp em nova aba; se o navegador bloquear, abre na mesma aba.
  const opened=window.open(url,'_blank');
  if(opened){opened.opener=null}else{window.location.href=url}
