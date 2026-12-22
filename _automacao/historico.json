@@ -1315,5 +1315,15 @@
     "url_midia": "https://aastecnologiaeditorial.com.br/midia/reel-2026-12-21-noite.mp4",
     "legenda": "Deu problema no site depois de pronto? Tem 90 dias de garantia.\n\nSite pronto não é site abandonado. Na AAS, a garantia de 90 dias cobre 4 situações:\n\n1. Um botão parou de funcionar: falha de funcionamento.\n2. Apareceu um erro na página: bug no código entregue.\n3. O link não leva a lugar nenhum: link quebrado.\n4. Ficou diferente do combinado: desvio do escopo.\n\nDeu problema? A gente resolve.\n\nSite a partir de R$ 700, no ar em 7 dias, com domínio e hospedagem inclusos. Pix ou cartão.\nPeça seu orçamento pelo link na bio.\n\nQual desses 4 problemas você já viveu com um site? Comenta o número.\n\n#criacaodesites #sitesprofissionais #webdesign #presencadigital #paginadevendas #garantia #empreendedorismo",
     "aprendizado": "Métricas antes de criar: os insights privados do vidIQ falharam (acesso expirado), então usei os dados públicos do perfil (21/12 19h): Reel de hoje de manhã (músicos, '3 COISAS') com 3 plays; 20/12 noite 4; 20/12 manhã 4; 19/12 noite 1 play; os Reels de projeto de 07/12 seguem no topo (Jazz 17, Brasa Burger 11), todos com 27 s e sem curtidas nos novos. Tema garantia fora dos últimos 10 posts (último em 16/12 noite, que nem chegou a sair) e diferente do Reel da manhã (nicho músicos); segunda sem carrossel. Melhorias de hoje: (1) capa com dor + número na faixa amarela ('DEU PROBLEMA? 90 DIAS'), juntando as duas fórmulas que mais retiveram; (2) os itens da garantia viraram situações que o cliente reconhece ('Um botão parou de funcionar') em vez de termos técnicos, com o nome da cobertura logo abaixo; (3) sequência 'COBERTO 1 DE 4' desde 1,5 s, sem introdução; (4) Mesa Rosa como prova, projeto que não aparecia em capa recente; (5) CTA de alívio ('Deu problema? A gente resolve.') e legenda com pergunta por número. 34 s, trilha 0. Testar: quando reconectar, publicar este rascunho e comparar retenção com o de 19/12 noite; se os 34 s reterem menos, voltar para 4 itens a 4,5 s (≈30 s)."
+  },
+  {
+    "data": "2026-12-22",
+    "formato": "reel",
+    "turno": "manhã",
+    "pilar": null,
+    "gancho": null,
+    "link": null,
+    "status": "NÃO PUBLICADO — às 7h10 BRT de 22/12 o vidIQ (vidiq_social_account_list) mostrou a conta 29530053906681574 com connectionActive=false e canPublish=false (reconnect: vidiq_social_account_connect). A conexão segue expirada desde 21/12 à noite. Pelo manual, não contornei e não gerei novo Reel para não acumular mídia sem publicar: o rascunho de 21/12 noite (postId 064a3f11-1ad2-41bf-8486-0cc0eaae8d85) continua pronto. O Alisson precisa reconectar o Instagram no vidIQ.",
+    "aprendizado": "Checar a conexão (vidiq_social_account_list → canPublish) antes de gerar mídia evita trabalho perdido. Quando reconectar: publicar primeiro o rascunho de 21/12 noite (garantia) e retomar a manhã com tema diferente de garantia, nicho músicos e preço (ex.: método em 4 etapas ou mito 'demora meses')."
   }
 ]
